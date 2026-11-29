@@ -1,6 +1,6 @@
 {
- "updated": "2026/11/29 17:46",
- "checked": "2026/11/29 17:46",
+ "updated": "2026/11/29 19:32",
+ "checked": "2026/11/29 19:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -262,33 +262,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1559134820720975932",
    "created": "2026-10-12T09:25:08.584000+00:00",
    "last_active": "2026-11-25",
-   "source": "forum"
-  },
-  {
-   "scenario": "絵に描いた龍　霜月の部",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-11-16",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-11-28",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridotite",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1568862117463986257",
-   "created": "2026-11-08T05:37:56.852000+00:00",
-   "last_active": "2026-11-28",
    "source": "forum"
   },
   {
@@ -987,6 +960,33 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-11-29",
+   "source": "forum"
+  },
+  {
+   "scenario": "絵に描いた龍　霜月の部",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-11-16",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-11-28",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridotite",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1568862117463986257",
+   "created": "2026-11-08T05:37:56.852000+00:00",
+   "last_active": "2026-11-28",
    "source": "forum"
   },
   {
