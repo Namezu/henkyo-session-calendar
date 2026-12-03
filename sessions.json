@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/03 14:16",
- "checked": "2026/12/03 17:16",
+ "updated": "2026/12/03 20:02",
+ "checked": "2026/12/03 20:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -57,7 +57,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1533847306410004540",
    "created": "2026-08-03T14:41:35.353000+00:00",
-   "last_active": "2026-11-26",
+   "last_active": "2026-12-03",
    "source": "forum"
   },
   {
@@ -319,7 +319,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1563105883267928216",
    "created": "2026-10-23T08:24:43.674000+00:00",
-   "last_active": "2026-11-26",
+   "last_active": "2026-12-03",
    "source": "forum"
   },
   {
@@ -592,12 +592,18 @@
    "source": "forum"
   },
   {
-   "scenario": "至高のコーヒーを求めて:ジェノサイド”キング”サーモン編",
+   "scenario": "至高のコーヒーを求めて:ジェノサイド”キング”サーモン編 第1卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "15:00",
+     "end": "18:00"
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
@@ -778,7 +784,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568896377810067528",
    "created": "2026-11-08T07:54:05.155000+00:00",
-   "last_active": "2026-11-26",
+   "last_active": "2026-12-03",
    "source": "forum"
   },
   {
@@ -4973,7 +4979,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "peridotite",
+   "gm": "peridot",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1536011776439615498",
    "created": "2026-08-09T14:02:25.222000+00:00",
