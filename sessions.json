@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/04 23:16",
- "checked": "2026/12/04 23:16",
+ "updated": "2026/12/04 23:32",
+ "checked": "2026/12/04 23:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -141,7 +141,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1573600996599267428",
    "created": "2026-11-21T07:28:33.682000+00:00",
-   "last_active": "2026-12-03",
+   "last_active": "2026-12-04",
    "source": "forum"
   },
   {
@@ -695,7 +695,7 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
