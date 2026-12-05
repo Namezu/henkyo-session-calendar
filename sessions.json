@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/05 15:16",
- "checked": "2026/12/05 15:16",
+ "updated": "2026/12/05 17:46",
+ "checked": "2026/12/05 17:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -561,27 +561,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568643178171473991",
    "created": "2026-11-07T15:07:57.657000+00:00",
-   "last_active": "2026-12-04",
-   "source": "forum"
-  },
-  {
-   "scenario": "第4回ランダムダンジョンRTA",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-05",
-     "start": "15:00",
-     "end": "17:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "イオタ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1578647792685944872",
-   "created": "2026-12-05T05:42:43.634000+00:00",
    "last_active": "2026-12-05",
    "source": "forum"
   },
@@ -836,6 +815,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-01",
+   "source": "forum"
+  },
+  {
+   "scenario": "第4回ランダムダンジョンRTA",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "15:00",
+     "end": "17:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "イオタ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1578647792685944872",
+   "created": "2026-12-05T05:42:43.634000+00:00",
+   "last_active": "2026-12-05",
    "source": "forum"
   },
   {
