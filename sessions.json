@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/05 21:01",
- "checked": "2026/12/05 21:01",
+ "updated": "2026/12/05 21:16",
+ "checked": "2026/12/05 21:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -621,21 +621,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568507977789612043",
    "created": "2026-11-07T06:10:43.374000+00:00",
-   "last_active": "2026-12-05",
-   "source": "forum"
-  },
-  {
-   "scenario": "ざわめく森のハニーベア",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [],
-   "open": false,
-   "suriawase": true,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1572996927497314474",
-   "created": "2026-11-19T15:28:12.385000+00:00",
    "last_active": "2026-12-05",
    "source": "forum"
   },
