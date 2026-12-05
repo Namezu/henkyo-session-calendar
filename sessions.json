@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/05 20:46",
- "checked": "2026/12/05 20:46",
+ "updated": "2026/12/05 21:01",
+ "checked": "2026/12/05 21:01",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -100,6 +100,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1573600996599267428",
    "created": "2026-11-21T07:28:33.682000+00:00",
    "last_active": "2026-12-04",
+   "source": "forum"
+  },
+  {
+   "scenario": "プロトxxx討滅戦",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "水樹",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1578741545673433178",
+   "created": "2026-12-05T11:55:16.088000+00:00",
+   "last_active": "2026-12-05",
    "source": "forum"
   },
   {
