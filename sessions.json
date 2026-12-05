@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/05 18:16",
- "checked": "2026/12/05 18:16",
+ "updated": "2026/12/05 18:32",
+ "checked": "2026/12/05 18:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -640,15 +640,9 @@
    "scenario": "ざわめく森のハニーベア",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-05",
-     "start": "21:00",
-     "end": null
-    }
-   ],
+   "dates": [],
    "open": false,
-   "suriawase": false,
+   "suriawase": true,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
