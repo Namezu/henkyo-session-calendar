@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/05 15:01",
- "checked": "2026/12/05 15:01",
+ "updated": "2026/12/05 15:16",
+ "checked": "2026/12/05 15:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -341,6 +341,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1572992678826737674",
    "created": "2026-11-19T15:11:19.423000+00:00",
    "last_active": "2026-12-02",
+   "source": "forum"
+  },
+  {
+   "scenario": "異譚:刹那に想いを込めて",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "reiran",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1578654286450139176",
+   "created": "2026-12-05T06:08:31.868000+00:00",
+   "last_active": "2026-12-05",
    "source": "forum"
   },
   {
