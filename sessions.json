@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/06 23:16",
- "checked": "2026/12/06 23:16",
+ "updated": "2026/12/07 00:16",
+ "checked": "2026/12/07 00:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -21,7 +21,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1570096849174528110",
    "created": "2026-11-11T15:24:19.832000+00:00",
-   "last_active": "2026-12-06",
+   "last_active": "2026-12-07",
    "source": "forum"
   },
   {
@@ -370,7 +370,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1578654286450139176",
    "created": "2026-12-05T06:08:31.868000+00:00",
-   "last_active": "2026-12-06",
+   "last_active": "2026-12-07",
    "source": "forum"
   },
   {
@@ -590,27 +590,6 @@
    "source": "forum"
   },
   {
-   "scenario": "高難易度:終末時計の観測者",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-06",
-     "start": "10:00",
-     "end": "14:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "くらり",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1568601116135129199",
-   "created": "2026-11-07T12:20:49.286000+00:00",
-   "last_active": "2026-12-06",
-   "source": "forum"
-  },
-  {
    "scenario": "絵に描いた龍 師走の部",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -700,27 +679,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1568507977789612043",
    "created": "2026-11-07T06:10:43.374000+00:00",
    "last_active": "2026-12-05",
-   "source": "forum"
-  },
-  {
-   "scenario": "万魔の迷宮",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-06",
-     "start": "15:30",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1579010749022339114",
-   "created": "2026-12-06T05:44:59.168000+00:00",
-   "last_active": "2026-12-06",
    "source": "forum"
   },
   {
@@ -880,6 +838,48 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
+   "last_active": "2026-12-06",
+   "source": "forum"
+  },
+  {
+   "scenario": "高難易度:終末時計の観測者",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "10:00",
+     "end": "14:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1568601116135129199",
+   "created": "2026-11-07T12:20:49.286000+00:00",
+   "last_active": "2026-12-06",
+   "source": "forum"
+  },
+  {
+   "scenario": "万魔の迷宮",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-06",
+     "start": "15:30",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1579010749022339114",
+   "created": "2026-12-06T05:44:59.168000+00:00",
    "last_active": "2026-12-06",
    "source": "forum"
   },
