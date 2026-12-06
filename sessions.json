@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/07 00:16",
- "checked": "2026/12/07 00:16",
+ "updated": "2026/12/07 00:31",
+ "checked": "2026/12/07 00:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -550,7 +550,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1547976361115648070",
    "created": "2026-09-11T14:25:24.500000+00:00",
-   "last_active": "2026-12-05",
+   "last_active": "2026-12-07",
    "source": "forum"
   },
   {
@@ -587,32 +587,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1579076800624074772",
    "created": "2026-12-06T10:07:27.097000+00:00",
    "last_active": "2026-12-06",
-   "source": "forum"
-  },
-  {
-   "scenario": "絵に描いた龍 師走の部",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-05",
-     "start": "21:00",
-     "end": "25:00"
-    },
-    {
-     "date": "2026-12-06",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1568643178171473991",
-   "created": "2026-11-07T15:07:57.657000+00:00",
-   "last_active": "2026-12-05",
    "source": "forum"
   },
   {
@@ -839,6 +813,32 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-06",
+   "source": "forum"
+  },
+  {
+   "scenario": "絵に描いた龍 師走の部",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-05",
+     "start": "21:00",
+     "end": "25:00"
+    },
+    {
+     "date": "2026-12-06",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1568643178171473991",
+   "created": "2026-11-07T15:07:57.657000+00:00",
+   "last_active": "2026-12-05",
    "source": "forum"
   },
   {
