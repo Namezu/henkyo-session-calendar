@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/06 21:32",
- "checked": "2026/12/06 21:32",
+ "updated": "2026/12/06 22:16",
+ "checked": "2026/12/06 22:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -356,9 +356,15 @@
    "scenario": "異譚:刹那に想いを込めて",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-30",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": true,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "reiran",
    "gm_active": true,
