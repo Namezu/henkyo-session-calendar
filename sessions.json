@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/07 20:17",
- "checked": "2026/12/07 20:17",
+ "updated": "2026/12/07 20:31",
+ "checked": "2026/12/07 20:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -257,7 +257,7 @@
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [],
-   "open": true,
+   "open": false,
    "suriawase": true,
    "ongoing": false,
    "gm": "くらり",
@@ -1852,7 +1852,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": null,
+   "gm": "ななさか ときわ",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568616797635219626",
    "created": "2026-11-07T13:23:08.047000+00:00",
