@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/07 20:31",
- "checked": "2026/12/07 20:31",
+ "updated": "2026/12/07 21:16",
+ "checked": "2026/12/07 21:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -21,6 +21,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1570096849174528110",
    "created": "2026-11-11T15:24:19.832000+00:00",
+   "last_active": "2026-12-07",
+   "source": "forum"
+  },
+  {
+   "scenario": "プロトxxx討滅戦 第2卓",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-17",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "水樹です",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1579469769550069851",
+   "created": "2026-12-07T12:08:58.190000+00:00",
    "last_active": "2026-12-07",
    "source": "forum"
   },
@@ -103,12 +124,18 @@
    "source": "forum"
   },
   {
-   "scenario": "プロトxxx討滅戦",
+   "scenario": "プロトxxx討滅戦 第1卓",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-16",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "水樹です",
    "gm_active": true,
