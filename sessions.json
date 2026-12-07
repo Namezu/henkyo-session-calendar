@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/07 09:16",
- "checked": "2026/12/07 09:16",
+ "updated": "2026/12/07 10:27",
+ "checked": "2026/12/07 10:27",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -578,9 +578,15 @@
    "scenario": "冰零は暁を拒む",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-23",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": true,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "reiran",
    "gm_active": true,
