@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/07 20:02",
- "checked": "2026/12/07 20:02",
+ "updated": "2026/12/07 20:17",
+ "checked": "2026/12/07 20:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -198,7 +198,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1571345071280754689",
    "created": "2026-11-15T02:04:19.173000+00:00",
-   "last_active": "2026-12-05",
+   "last_active": "2026-12-07",
    "source": "forum"
   },
   {
@@ -250,6 +250,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1578003135362900050",
    "created": "2026-12-03T11:01:05.351000+00:00",
    "last_active": "2026-12-05",
+   "source": "forum"
+  },
+  {
+   "scenario": "竜骸樹",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1579454393651302532",
+   "created": "2026-12-07T11:07:52.290000+00:00",
+   "last_active": "2026-12-07",
    "source": "forum"
   },
   {
@@ -1837,7 +1852,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "ななさか ときわ",
+   "gm": null,
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568616797635219626",
    "created": "2026-11-07T13:23:08.047000+00:00",
