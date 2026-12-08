@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/08 17:01",
- "checked": "2026/12/08 17:01",
+ "updated": "2026/12/08 18:02",
+ "checked": "2026/12/08 18:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -638,27 +638,6 @@
    "source": "forum"
   },
   {
-   "scenario": "聖女様が救ってくださる（難易度高め）",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "13:00",
-     "end": "17:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "まひろ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1579073718431252530",
-   "created": "2026-12-06T09:55:12.245000+00:00",
-   "last_active": "2026-12-06",
-   "source": "forum"
-  },
-  {
    "scenario": "冰零は暁を拒む",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -902,7 +881,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
-   "last_active": "2026-12-06",
+   "last_active": "2026-12-08",
    "source": "forum"
   },
   {
