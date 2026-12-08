@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/08 11:02",
- "checked": "2026/12/08 11:02",
+ "updated": "2026/12/08 12:02",
+ "checked": "2026/12/08 12:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -419,6 +419,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1571082678130708601",
    "created": "2026-11-14T08:41:39.771000+00:00",
    "last_active": "2026-12-01",
+   "source": "forum"
+  },
+  {
+   "scenario": "死人の沼地の大清掃",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "むむこ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1579691578832986183",
+   "created": "2026-12-08T02:50:21.644000+00:00",
+   "last_active": "2026-12-08",
    "source": "forum"
   },
   {
