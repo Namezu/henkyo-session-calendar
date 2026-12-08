@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/08 10:16",
- "checked": "2026/12/08 10:16",
+ "updated": "2026/12/08 10:31",
+ "checked": "2026/12/08 10:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -240,7 +240,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1576233853897416865",
    "created": "2026-11-28T13:50:35.778000+00:00",
-   "last_active": "2026-12-06",
+   "last_active": "2026-12-08",
    "source": "forum"
   },
   {
@@ -283,9 +283,15 @@
    "scenario": "竜骸樹",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-27",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "くらり",
    "gm_active": true,
