@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/08 15:46",
- "checked": "2026/12/08 15:46",
+ "updated": "2026/12/08 16:02",
+ "checked": "2026/12/08 16:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -376,6 +376,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1573601838274711592",
    "created": "2026-11-21T07:31:54.353000+00:00",
+   "last_active": "2026-12-08",
+   "source": "forum"
+  },
+  {
+   "scenario": "夢の闘技場～ヴァンパイアの主",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "taku",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1579753929976057906",
+   "created": "2026-12-08T06:58:07.315000+00:00",
    "last_active": "2026-12-08",
    "source": "forum"
   },
