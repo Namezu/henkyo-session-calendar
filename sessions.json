@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/10 21:02",
- "checked": "2026/12/10 21:02",
+ "updated": "2026/12/10 21:16",
+ "checked": "2026/12/10 21:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -433,7 +433,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1571082678130708601",
    "created": "2026-11-14T08:41:39.771000+00:00",
-   "last_active": "2026-12-09",
+   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
@@ -455,27 +455,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1579691578832986183",
    "created": "2026-12-08T02:50:21.644000+00:00",
    "last_active": "2026-12-10",
-   "source": "forum"
-  },
-  {
-   "scenario": "かりそめの魔女",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-06-20",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1508851137892192277",
-   "created": "2026-05-26T15:15:44.372000+00:00",
-   "last_active": "2026-12-06",
    "source": "forum"
   },
   {
@@ -825,15 +804,9 @@
    "scenario": "混沌の遺跡 第2卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
+   "dates": [],
    "open": false,
-   "suriawase": false,
+   "suriawase": true,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
@@ -5842,6 +5815,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1526557321449312257",
    "created": "2026-07-14T11:53:47.497000+00:00",
    "last_active": "2026-08-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "かりそめの魔女",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-06-20",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1508851137892192277",
+   "created": "2026-05-26T15:15:44.372000+00:00",
+   "last_active": "2026-12-06",
    "source": "forum"
   },
   {
