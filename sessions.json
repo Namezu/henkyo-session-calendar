@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/10 12:02",
- "checked": "2026/12/10 12:02",
+ "updated": "2026/12/10 12:16",
+ "checked": "2026/12/10 12:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -411,14 +411,14 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "reiran",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1578654286450139176",
    "created": "2026-12-05T06:08:31.868000+00:00",
-   "last_active": "2026-12-09",
+   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
