@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/10 11:16",
- "checked": "2026/12/10 11:16",
+ "updated": "2026/12/10 12:02",
+ "checked": "2026/12/10 12:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -656,6 +656,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1578968369208754176",
    "created": "2026-12-06T02:56:35.033000+00:00",
    "last_active": "2026-12-09",
+   "source": "forum"
+  },
+  {
+   "scenario": "至高のコーヒーを求めて:ジェノサイド”キング”サーモン編 第1卓",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [],
+   "open": false,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1573601979610042449",
+   "created": "2026-11-21T07:32:28.050000+00:00",
+   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
