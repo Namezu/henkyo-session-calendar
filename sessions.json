@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/10 16:32",
- "checked": "2026/12/10 16:32",
+ "updated": "2026/12/10 16:46",
+ "checked": "2026/12/10 16:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -1034,27 +1034,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1576189627935629493",
    "created": "2026-11-28T10:54:51.487000+00:00",
    "last_active": "2026-12-05",
-   "source": "forum"
-  },
-  {
-   "scenario": "エピソード:ダークCP第二陣 背教者達のルサンチマン 欺くルミナ 黒のマルクト",
-   "reg": "アリアンロッド2E",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-02-24",
-     "start": "21:00",
-     "end": "23:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1412424599966187590",
-   "created": "2025-09-02T13:11:06.212000+00:00",
-   "last_active": "2026-02-24",
    "source": "forum"
   },
   {
@@ -4741,37 +4720,6 @@
    "source": "forum"
   },
   {
-   "scenario": "陽だまりへ連れ出して",
-   "reg": "アンコールを流星に",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-09-15",
-     "start": "21:00",
-     "end": "24:00"
-    },
-    {
-     "date": "2026-09-16",
-     "start": "21:00",
-     "end": "24:00"
-    },
-    {
-     "date": "2026-09-17",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1509558940235727021",
-   "created": "2026-05-28T14:08:17.601000+00:00",
-   "last_active": "2026-09-17",
-   "source": "forum"
-  },
-  {
    "scenario": "精霊に愛される少女 第二陣",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -4811,76 +4759,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1539887651065167872",
    "created": "2026-08-20T06:43:45.743000+00:00",
    "last_active": "2026-09-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "帝国の玉座",
-   "reg": "アンコールを流星に",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-03",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-08-06",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-08-10",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-08-21",
-     "start": "21:00",
-     "end": null
-    },
-    {
-     "date": "2026-09-07",
-     "start": "21:00",
-     "end": null
-    },
-    {
-     "date": "2026-09-11",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1498278304875286559",
-   "created": "2026-04-27T11:03:04.547000+00:00",
-   "last_active": "2026-09-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "修練:氷の申し子たち",
-   "reg": "氷原開拓団",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-04-27",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "Nn(エヌ)",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1495052336056369265",
-   "created": "2026-04-18T13:24:13.645000+00:00",
-   "last_active": "2026-04-27",
    "source": "forum"
   },
   {
@@ -5175,33 +5053,6 @@
    "source": "forum"
   },
   {
-   "scenario": "はるかぜのしらべ",
-   "reg": "氷原開拓団",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-19",
-     "start": null,
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-08-27",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "Mizshiro",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1457368264685387826",
-   "created": "2026-01-04T13:41:10.894000+00:00",
-   "last_active": "2026-08-28",
-   "source": "forum"
-  },
-  {
    "scenario": "幻想ダンジョン3（ランダムダンジョン形式）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5286,27 +5137,6 @@
    "source": "forum"
   },
   {
-   "scenario": "血の回廊事件･再臨",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-23",
-     "start": "9:00",
-     "end": "14:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1522916926219878410",
-   "created": "2026-07-04T10:48:09.639000+00:00",
-   "last_active": "2026-08-23",
-   "source": "forum"
-  },
-  {
    "scenario": "戦々恐々、最恐トリオ",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5346,27 +5176,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1528444489482506420",
    "created": "2026-07-19T16:52:43.418000+00:00",
    "last_active": "2026-08-22",
-   "source": "forum"
-  },
-  {
-   "scenario": "少女の手紙",
-   "reg": "アンコールを流星に",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-19",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1524034107204698202",
-   "created": "2026-07-07T12:47:26.342000+00:00",
-   "last_active": "2026-08-20",
    "source": "forum"
   },
   {
@@ -5622,6 +5431,596 @@
    "source": "forum"
   },
   {
+   "scenario": "ランダムダンジョン･ダブルシャドウズ",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-07-25",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1529464481799737424",
+   "created": "2026-07-22T12:25:48.537000+00:00",
+   "last_active": "2026-07-26",
+   "source": "forum"
+  },
+  {
+   "scenario": "影は名を騙る",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-07-15",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1526076820791759038",
+   "created": "2026-07-13T04:04:27.213000+00:00",
+   "last_active": "2026-07-15",
+   "source": "forum"
+  },
+  {
+   "scenario": "出来ればキャンペにしたいダブルクロス",
+   "reg": "ダブルクロス3rd",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-09-20",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-23",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-27",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-10-22",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-10-23",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-10-27",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-11-26",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-12-01",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-12-08",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "一藻通",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1536341101936648293",
+   "created": "2026-08-10T11:51:02.539000+00:00",
+   "last_active": "2026-12-09",
+   "source": "forum"
+  },
+  {
+   "scenario": "力試し",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-14",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "豆の塩ゆで",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
+   "created": "2026-10-18T10:51:44.092000+00:00",
+   "last_active": "2026-12-07",
+   "source": "forum"
+  },
+  {
+   "scenario": "「新しい日常」",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-04",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-10",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-12",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1565369176246198332",
+   "created": "2026-10-29T14:18:14.770000+00:00",
+   "last_active": "2026-12-10",
+   "source": "forum"
+  },
+  {
+   "scenario": "埋もれた灯",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-25",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-26",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-28",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1569726073267027979",
+   "created": "2026-11-10T14:50:59.967000+00:00",
+   "last_active": "2026-12-04",
+   "source": "forum"
+  },
+  {
+   "scenario": "猿山潰し！ 第2卓",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-03",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "水樹です",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1558082209070588005",
+   "created": "2026-10-09T11:42:26.410000+00:00",
+   "last_active": "2026-12-03",
+   "source": "forum"
+  },
+  {
+   "scenario": "猿山潰し！ 第1卓",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-10-21",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "水樹",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1554884118561685585",
+   "created": "2026-09-30T15:54:22.215000+00:00",
+   "last_active": "2026-10-21",
+   "source": "forum"
+  },
+  {
+   "scenario": "傷痕",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-11-09",
+     "start": "21:00",
+     "end": null
+    },
+    {
+     "date": "2026-11-10",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1541474800612937819",
+   "created": "2026-08-24T15:50:31.683000+00:00",
+   "last_active": "2026-11-09",
+   "source": "forum"
+  },
+  {
+   "scenario": "門出",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-10-25",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-10-28",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-10-29",
+     "start": "21:30",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1540726956558000198",
+   "created": "2026-08-22T14:18:51.766000+00:00",
+   "last_active": "2026-10-29",
+   "source": "forum"
+  },
+  {
+   "scenario": "をする",
+   "reg": "ガラクティア",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-10-10",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "一藻通",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1558285360646062140",
+   "created": "2026-10-10T01:09:41.520000+00:00",
+   "last_active": "2026-10-11",
+   "source": "forum"
+  },
+  {
+   "scenario": "紅翔",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-09-02",
+     "start": "21:00",
+     "end": "25:00"
+    },
+    {
+     "date": "2026-09-04",
+     "start": "21:00",
+     "end": "25:00"
+    },
+    {
+     "date": "2026-09-14",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "豆の塩ゆで",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531650575111028736",
+   "created": "2026-07-28T13:12:33.798000+00:00",
+   "last_active": "2026-09-02",
+   "source": "forum"
+  },
+  {
+   "scenario": "ヘルパゴス",
+   "reg": null,
+   "reg_is_name": true,
+   "dates": [
+    {
+     "date": "2026-08-27",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
+   "created": "2026-08-27T11:02:01.907000+00:00",
+   "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "旅路",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-20",
+     "start": "21:00",
+     "end": null
+    },
+    {
+     "date": "2026-08-24",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1526557321449312257",
+   "created": "2026-07-14T11:53:47.497000+00:00",
+   "last_active": "2026-08-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "エピソード:ダークCP第二陣 背教者達のルサンチマン 欺くルミナ 黒のマルクト",
+   "reg": "アリアンロッド2E",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-02-24",
+     "start": "21:00",
+     "end": "23:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1412424599966187590",
+   "created": "2025-09-02T13:11:06.212000+00:00",
+   "last_active": "2026-02-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "陽だまりへ連れ出して",
+   "reg": "アンコールを流星に",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-09-15",
+     "start": "21:00",
+     "end": "24:00"
+    },
+    {
+     "date": "2026-09-16",
+     "start": "21:00",
+     "end": "24:00"
+    },
+    {
+     "date": "2026-09-17",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1509558940235727021",
+   "created": "2026-05-28T14:08:17.601000+00:00",
+   "last_active": "2026-09-17",
+   "source": "forum"
+  },
+  {
+   "scenario": "帝国の玉座",
+   "reg": "アンコールを流星に",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-03",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-08-06",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-08-10",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-08-21",
+     "start": "21:00",
+     "end": null
+    },
+    {
+     "date": "2026-09-07",
+     "start": "21:00",
+     "end": null
+    },
+    {
+     "date": "2026-09-11",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1498278304875286559",
+   "created": "2026-04-27T11:03:04.547000+00:00",
+   "last_active": "2026-09-11",
+   "source": "forum"
+  },
+  {
+   "scenario": "修練:氷の申し子たち",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-04-27",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "Nn(エヌ)",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1495052336056369265",
+   "created": "2026-04-18T13:24:13.645000+00:00",
+   "last_active": "2026-04-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "はるかぜのしらべ",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-19",
+     "start": null,
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-08-27",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "Mizshiro",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1457368264685387826",
+   "created": "2026-01-04T13:41:10.894000+00:00",
+   "last_active": "2026-08-28",
+   "source": "forum"
+  },
+  {
+   "scenario": "血の回廊事件･再臨",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-23",
+     "start": "9:00",
+     "end": "14:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1522916926219878410",
+   "created": "2026-07-04T10:48:09.639000+00:00",
+   "last_active": "2026-08-23",
+   "source": "forum"
+  },
+  {
+   "scenario": "少女の手紙",
+   "reg": "アンコールを流星に",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-19",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1524034107204698202",
+   "created": "2026-07-07T12:47:26.342000+00:00",
+   "last_active": "2026-08-20",
+   "source": "forum"
+  },
+  {
    "scenario": "名探偵？ノックス・ホップスフィールド",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -5682,27 +6081,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1520698991740846091",
    "created": "2026-06-28T07:54:52.852000+00:00",
    "last_active": "2026-07-28",
-   "source": "forum"
-  },
-  {
-   "scenario": "ランダムダンジョン･ダブルシャドウズ",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-07-25",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1529464481799737424",
-   "created": "2026-07-22T12:25:48.537000+00:00",
-   "last_active": "2026-07-26",
    "source": "forum"
   },
   {
@@ -5850,27 +6228,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1524064295493697647",
    "created": "2026-07-07T14:47:23.791000+00:00",
    "last_active": "2026-07-17",
-   "source": "forum"
-  },
-  {
-   "scenario": "影は名を騙る",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-07-15",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1526076820791759038",
-   "created": "2026-07-13T04:04:27.213000+00:00",
-   "last_active": "2026-07-15",
    "source": "forum"
   },
   {
@@ -30471,363 +30828,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1097724681605349469",
    "created": "2023-04-18T03:25:58.833000+00:00",
    "last_active": "2023-04-22",
-   "source": "forum"
-  },
-  {
-   "scenario": "出来ればキャンペにしたいダブルクロス",
-   "reg": "ダブルクロス3rd",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-09-20",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-23",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-27",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-10-22",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-10-23",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-10-27",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-11-26",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-12-01",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-12-08",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "一藻通",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1536341101936648293",
-   "created": "2026-08-10T11:51:02.539000+00:00",
-   "last_active": "2026-12-09",
-   "source": "forum"
-  },
-  {
-   "scenario": "力試し",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-13",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-14",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "豆の塩ゆで",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
-   "created": "2026-10-18T10:51:44.092000+00:00",
-   "last_active": "2026-12-07",
-   "source": "forum"
-  },
-  {
-   "scenario": "「新しい日常」",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-04",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-10",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-12",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1565369176246198332",
-   "created": "2026-10-29T14:18:14.770000+00:00",
-   "last_active": "2026-12-10",
-   "source": "forum"
-  },
-  {
-   "scenario": "埋もれた灯",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-26",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-28",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1569726073267027979",
-   "created": "2026-11-10T14:50:59.967000+00:00",
-   "last_active": "2026-12-04",
-   "source": "forum"
-  },
-  {
-   "scenario": "猿山潰し！ 第2卓",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-03",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "水樹です",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1558082209070588005",
-   "created": "2026-10-09T11:42:26.410000+00:00",
-   "last_active": "2026-12-03",
-   "source": "forum"
-  },
-  {
-   "scenario": "猿山潰し！ 第1卓",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-10-21",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "水樹",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1554884118561685585",
-   "created": "2026-09-30T15:54:22.215000+00:00",
-   "last_active": "2026-10-21",
-   "source": "forum"
-  },
-  {
-   "scenario": "傷痕",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-11-09",
-     "start": "21:00",
-     "end": null
-    },
-    {
-     "date": "2026-11-10",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1541474800612937819",
-   "created": "2026-08-24T15:50:31.683000+00:00",
-   "last_active": "2026-11-09",
-   "source": "forum"
-  },
-  {
-   "scenario": "門出",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-10-25",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-10-28",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-10-29",
-     "start": "21:30",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1540726956558000198",
-   "created": "2026-08-22T14:18:51.766000+00:00",
-   "last_active": "2026-10-29",
-   "source": "forum"
-  },
-  {
-   "scenario": "をする",
-   "reg": "ガラクティア",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-10-10",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "一藻通",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1558285360646062140",
-   "created": "2026-10-10T01:09:41.520000+00:00",
-   "last_active": "2026-10-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "紅翔",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-09-02",
-     "start": "21:00",
-     "end": "25:00"
-    },
-    {
-     "date": "2026-09-04",
-     "start": "21:00",
-     "end": "25:00"
-    },
-    {
-     "date": "2026-09-14",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "豆の塩ゆで",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531650575111028736",
-   "created": "2026-07-28T13:12:33.798000+00:00",
-   "last_active": "2026-09-02",
-   "source": "forum"
-  },
-  {
-   "scenario": "ヘルパゴス",
-   "reg": null,
-   "reg_is_name": true,
-   "dates": [
-    {
-     "date": "2026-08-27",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
-   "created": "2026-08-27T11:02:01.907000+00:00",
-   "last_active": "2026-08-27",
-   "source": "forum"
-  },
-  {
-   "scenario": "旅路",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-20",
-     "start": "21:00",
-     "end": null
-    },
-    {
-     "date": "2026-08-24",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1526557321449312257",
-   "created": "2026-07-14T11:53:47.497000+00:00",
-   "last_active": "2026-08-24",
    "source": "forum"
   },
   {
