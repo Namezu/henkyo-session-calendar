@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/10 20:02",
- "checked": "2026/12/10 20:02",
+ "updated": "2026/12/10 20:16",
+ "checked": "2026/12/10 20:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -641,6 +641,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1579076800624074772",
    "created": "2026-12-06T10:07:27.097000+00:00",
    "last_active": "2026-12-08",
+   "source": "forum"
+  },
+  {
+   "scenario": "不定形の迷宮",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-10",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580540520839782510",
+   "created": "2026-12-10T11:03:45.191000+00:00",
+   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
@@ -5564,7 +5585,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
    "created": "2026-10-18T10:51:44.092000+00:00",
-   "last_active": "2026-12-07",
+   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
