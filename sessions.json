@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/11 00:32",
- "checked": "2026/12/11 00:32",
+ "updated": "2026/12/11 00:47",
+ "checked": "2026/12/11 00:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -178,27 +178,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1572440437577351228",
    "created": "2026-11-18T02:36:54.849000+00:00",
    "last_active": "2026-12-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "災厄を運ぶ黒竜",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-10",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1571345071280754689",
-   "created": "2026-11-15T02:04:19.173000+00:00",
-   "last_active": "2026-12-10",
    "source": "forum"
   },
   {
@@ -843,6 +822,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
+   "last_active": "2026-12-10",
+   "source": "forum"
+  },
+  {
+   "scenario": "災厄を運ぶ黒竜",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-10",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1571345071280754689",
+   "created": "2026-11-15T02:04:19.173000+00:00",
    "last_active": "2026-12-10",
    "source": "forum"
   },
