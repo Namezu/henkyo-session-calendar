@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 01:31",
- "checked": "2026/12/12 01:31",
+ "updated": "2026/12/12 02:02",
+ "checked": "2026/12/12 02:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -124,6 +124,27 @@
    "source": "forum"
   },
   {
+   "scenario": "タッグ闘技場 Bブロック",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "9:00",
+     "end": "12:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580992482462666893",
+   "created": "2026-12-11T16:59:41.239000+00:00",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
    "scenario": "アイスメイトでも水着が着たい！～裁縫編",
    "reg": "氷原開拓団",
    "reg_is_name": false,
@@ -223,6 +244,21 @@
    "source": "forum"
   },
   {
+   "scenario": "三光を司る妖精",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "DIOS",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
+   "created": "2026-12-11T16:59:47.483000+00:00",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
    "scenario": "竜骸樹",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -244,17 +280,17 @@
    "source": "forum"
   },
   {
-   "scenario": "タッグ闘技場",
+   "scenario": "タッグ闘技場 Aブロック",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
    "dates": [
     {
      "date": "2026-12-12",
      "start": "9:00",
-     "end": null
+     "end": "12:00"
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "peridot",
@@ -866,7 +902,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "しえすた",
+   "gm": "Tobari",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580910940222922812",
    "created": "2026-12-11T11:35:40.054000+00:00",
