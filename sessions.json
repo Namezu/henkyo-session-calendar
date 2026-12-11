@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/11 21:31",
- "checked": "2026/12/11 21:31",
+ "updated": "2026/12/11 21:46",
+ "checked": "2026/12/11 21:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5630,6 +5630,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1569726073267027979",
    "created": "2026-11-10T14:50:59.967000+00:00",
+   "last_active": "2026-12-11",
+   "source": "forum"
+  },
+  {
+   "scenario": "Ex.「Academy Interlude」",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580926655671701544",
+   "created": "2026-12-11T12:38:06.909000+00:00",
    "last_active": "2026-12-11",
    "source": "forum"
   },
