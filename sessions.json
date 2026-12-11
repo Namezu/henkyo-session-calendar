@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/11 09:46",
- "checked": "2026/12/11 09:46",
+ "updated": "2026/12/11 10:31",
+ "checked": "2026/12/11 10:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -437,7 +437,7 @@
    "source": "forum"
   },
   {
-   "scenario": "追放者セッティング",
+   "scenario": "ここで寝る",
    "reg": "アビスウォーカー",
    "reg_is_name": false,
    "dates": [
@@ -454,7 +454,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1572993038723317760",
    "created": "2026-11-19T15:12:45.229000+00:00",
-   "last_active": "2026-12-08",
+   "last_active": "2026-12-11",
    "source": "forum"
   },
   {
