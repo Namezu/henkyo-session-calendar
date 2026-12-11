@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/11 21:46",
- "checked": "2026/12/11 21:46",
+ "updated": "2026/12/12 00:02",
+ "checked": "2026/12/12 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -4787,45 +4787,6 @@
    "source": "forum"
   },
   {
-   "scenario": "WS2-4 眩暈と葬送",
-   "reg": "氷原開拓団",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-06",
-     "start": null,
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-08-26",
-     "start": null,
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-01",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-06",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "Mizshiro",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1526554858289758330",
-   "created": "2026-07-14T11:44:00.234000+00:00",
-   "last_active": "2026-09-06",
-   "source": "forum"
-  },
-  {
    "scenario": "スカイフォール アルフィオレの戦い",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5820,6 +5781,45 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "WS2-4 眩暈と葬送",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-06",
+     "start": null,
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-08-26",
+     "start": null,
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-01",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-06",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "Mizshiro",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1526554858289758330",
+   "created": "2026-07-14T11:44:00.234000+00:00",
+   "last_active": "2026-09-06",
    "source": "forum"
   },
   {
