@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/11 08:31",
- "checked": "2026/12/11 08:31",
+ "updated": "2026/12/11 09:32",
+ "checked": "2026/12/11 09:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -546,6 +546,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1547976361115648070",
    "created": "2026-09-11T14:25:24.500000+00:00",
    "last_active": "2026-12-10",
+   "source": "forum"
+  },
+  {
+   "scenario": "ランダムダンジョン/ハードコア",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580742413838712973",
+   "created": "2026-12-11T00:26:00.233000+00:00",
+   "last_active": "2026-12-11",
    "source": "forum"
   },
   {
