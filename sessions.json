@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 01:02",
- "checked": "2026/12/12 01:02",
+ "updated": "2026/12/12 01:16",
+ "checked": "2026/12/12 01:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -219,7 +219,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1578003135362900050",
    "created": "2026-12-03T11:01:05.351000+00:00",
-   "last_active": "2026-12-11",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
@@ -602,7 +602,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1573601979610042449",
    "created": "2026-11-21T07:32:28.050000+00:00",
-   "last_active": "2026-12-11",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
@@ -793,15 +793,21 @@
    "scenario": "脅威のデスキャリバードラゴン（高難易度）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-04",
+     "start": null,
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
-   "last_active": "2026-12-11",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
