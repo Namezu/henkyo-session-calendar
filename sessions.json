@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 23:46",
- "checked": "2026/12/12 23:46",
+ "updated": "2026/12/13 00:02",
+ "checked": "2026/12/13 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -183,27 +183,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1571163697638936637",
    "created": "2026-11-14T14:03:36.327000+00:00",
-   "last_active": "2026-12-12",
-   "source": "forum"
-  },
-  {
-   "scenario": "春を知らない精霊",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1572440437577351228",
-   "created": "2026-11-18T02:36:54.849000+00:00",
    "last_active": "2026-12-12",
    "source": "forum"
   },
@@ -919,6 +898,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
+   "scenario": "春を知らない精霊",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1572440437577351228",
+   "created": "2026-11-18T02:36:54.849000+00:00",
    "last_active": "2026-12-12",
    "source": "forum"
   },
