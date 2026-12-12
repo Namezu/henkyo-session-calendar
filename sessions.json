@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 19:02",
- "checked": "2026/12/12 19:02",
+ "updated": "2026/12/12 19:16",
+ "checked": "2026/12/12 19:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -33719,6 +33719,12 @@
   }
  ],
  "unparsed": [
+  {
+   "title": "何かする",
+   "url": "https://discord.com/channels/1001833522723561593/1581249833518239744",
+   "gm": "dabdab",
+   "open": false
+  },
   {
    "title": "12月、1月調整【ピースメイカー】三光を司る妖精",
    "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
