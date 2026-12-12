@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 16:46",
- "checked": "2026/12/12 16:46",
+ "updated": "2026/12/12 17:02",
+ "checked": "2026/12/12 17:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -340,7 +340,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1579753929976057906",
    "created": "2026-12-08T06:58:07.315000+00:00",
-   "last_active": "2026-12-10",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
@@ -424,6 +424,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1575494110545182793",
    "created": "2026-11-26T12:51:07.219000+00:00",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
+   "scenario": "シナリオ未定",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "taku",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1581218564654768250",
+   "created": "2026-12-12T07:58:03.434000+00:00",
    "last_active": "2026-12-12",
    "source": "forum"
   },
