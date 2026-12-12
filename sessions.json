@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 10:02",
- "checked": "2026/12/12 10:02",
+ "updated": "2026/12/12 11:02",
+ "checked": "2026/12/12 11:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -232,9 +232,15 @@
    "scenario": "至高のコーヒーを求めて:ジェノサイド”キング”サーモン編 第2卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-14",
+     "start": null,
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
@@ -542,10 +548,15 @@
      "start": "21:00",
      "end": null,
      "held": true
+    },
+    {
+     "date": "2027-01-23",
+     "start": "21:00",
+     "end": null
     }
    ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
@@ -615,9 +626,15 @@
    "scenario": "至高のコーヒーを求めて:ジェノサイド”キング”サーモン編 第1卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-03",
+     "start": "14:00",
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
@@ -681,15 +698,21 @@
    "scenario": "ざわめく森のハニーベア",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-16",
+     "start": null,
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1572996927497314474",
    "created": "2026-11-19T15:28:12.385000+00:00",
-   "last_active": "2026-12-11",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
@@ -778,9 +801,15 @@
    "scenario": "混沌の遺跡 第2卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2026-12-18",
+     "start": null,
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
