@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 21:46",
- "checked": "2026/12/12 21:46",
+ "updated": "2026/12/12 22:31",
+ "checked": "2026/12/12 22:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5745,7 +5745,22 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580926655671701544",
    "created": "2026-12-11T12:38:06.909000+00:00",
-   "last_active": "2026-12-11",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
+   "scenario": "「眠れぬ魂」",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "カピでしかない",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1581300551889592360",
+   "created": "2026-12-12T13:23:50.714000+00:00",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
