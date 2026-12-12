@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 19:33",
- "checked": "2026/12/12 19:33",
+ "updated": "2026/12/12 19:47",
+ "checked": "2026/12/12 19:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -809,6 +809,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568896377810067528",
    "created": "2026-11-08T07:54:05.155000+00:00",
+   "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
+   "scenario": "回すシナリオも未定",
+   "reg": "レギュ未定",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1581260487151063080",
+   "created": "2026-12-12T10:44:38.536000+00:00",
    "last_active": "2026-12-12",
    "source": "forum"
   },
