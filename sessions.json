@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 20:31",
- "checked": "2026/12/12 20:31",
+ "updated": "2026/12/12 20:46",
+ "checked": "2026/12/12 20:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -82,7 +82,7 @@
    "source": "forum"
   },
   {
-   "scenario": "エリン至高の極上グルメ十選:ジェノサイド”キング”サーモン編",
+   "scenario": "熾火の大地",
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [
@@ -849,7 +849,7 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "peridot",
