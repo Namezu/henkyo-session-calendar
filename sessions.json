@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 20:16",
- "checked": "2026/12/12 20:16",
+ "updated": "2026/12/12 20:31",
+ "checked": "2026/12/12 20:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -82,7 +82,7 @@
    "source": "forum"
   },
   {
-   "scenario": "未定",
+   "scenario": "エリン至高の極上グルメ十選:ジェノサイド”キング”サーモン編",
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [
@@ -313,7 +313,7 @@
    "source": "forum"
   },
   {
-   "scenario": "天球儀の日常と月のお告げ第二回",
+   "scenario": "夕食の食材が足りないんや、一狩行ってきてや",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
    "dates": [
@@ -322,10 +322,15 @@
      "start": "21:00",
      "end": "25:00",
      "held": true
+    },
+    {
+     "date": "2026-12-26",
+     "start": "21:00",
+     "end": "24:00"
     }
    ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "taku",
    "gm_active": true,
