@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 12:16",
- "checked": "2026/12/12 12:16",
+ "updated": "2026/12/12 13:02",
+ "checked": "2026/12/12 13:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -268,27 +268,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1579454393651302532",
    "created": "2026-12-07T11:07:52.290000+00:00",
    "last_active": "2026-12-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "タッグ闘技場 Aブロック",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "9:00",
-     "end": "12:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1580976655231361027",
-   "created": "2026-12-11T15:56:47.733000+00:00",
-   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
@@ -879,6 +858,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-10",
+   "source": "forum"
+  },
+  {
+   "scenario": "タッグ闘技場 Aブロック",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-12",
+     "start": "9:00",
+     "end": "12:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580976655231361027",
+   "created": "2026-12-11T15:56:47.733000+00:00",
+   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
