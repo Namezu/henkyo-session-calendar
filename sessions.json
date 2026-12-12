@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/12 15:16",
- "checked": "2026/12/12 15:16",
+ "updated": "2026/12/12 16:02",
+ "checked": "2026/12/12 16:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -488,27 +488,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1575490930624954440",
    "created": "2026-11-26T12:38:29.067000+00:00",
    "last_active": "2026-12-11",
-   "source": "forum"
-  },
-  {
-   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-12",
-     "start": "16:00",
-     "end": "19:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "しえすた",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1581191138767806524",
-   "created": "2026-12-12T06:09:04.593000+00:00",
-   "last_active": "2026-12-12",
    "source": "forum"
   },
   {
