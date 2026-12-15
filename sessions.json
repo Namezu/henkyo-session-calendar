@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/15 14:32",
- "checked": "2026/12/15 14:32",
+ "updated": "2026/12/15 15:02",
+ "checked": "2026/12/15 15:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -688,27 +688,6 @@
    "source": "forum"
   },
   {
-   "scenario": "宝箱？の塔",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-13",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "くらり",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1568507977789612043",
-   "created": "2026-11-07T06:10:43.374000+00:00",
-   "last_active": "2026-12-13",
-   "source": "forum"
-  },
-  {
    "scenario": "ざわめく森のハニーベア",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -887,6 +866,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-15",
+   "source": "forum"
+  },
+  {
+   "scenario": "宝箱？の塔",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1568507977789612043",
+   "created": "2026-11-07T06:10:43.374000+00:00",
+   "last_active": "2026-12-13",
    "source": "forum"
   },
   {
