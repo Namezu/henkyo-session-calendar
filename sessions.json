@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/15 11:46",
- "checked": "2026/12/15 11:46",
+ "updated": "2026/12/15 13:02",
+ "checked": "2026/12/15 13:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -787,7 +787,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1540708067702997062",
    "created": "2026-08-22T13:03:48.312000+00:00",
-   "last_active": "2026-12-10",
+   "last_active": "2026-12-15",
    "source": "forum"
   },
   {
@@ -5781,32 +5781,6 @@
    "source": "forum"
   },
   {
-   "scenario": "力試し",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-13",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-14",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "豆の塩ゆで",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
-   "created": "2026-10-18T10:51:44.092000+00:00",
-   "last_active": "2026-12-15",
-   "source": "forum"
-  },
-  {
    "scenario": "埋もれた灯",
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
@@ -5865,6 +5839,32 @@
    "url": "https://discord.com/channels/1001833522723561593/1581300551889592360",
    "created": "2026-12-12T13:23:50.714000+00:00",
    "last_active": "2026-12-12",
+   "source": "forum"
+  },
+  {
+   "scenario": "力試し",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-14",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "豆の塩ゆで",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
+   "created": "2026-10-18T10:51:44.092000+00:00",
+   "last_active": "2026-12-15",
    "source": "forum"
   },
   {
