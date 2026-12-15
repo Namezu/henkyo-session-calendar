@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/15 09:31",
- "checked": "2026/12/15 09:31",
+ "updated": "2026/12/15 10:02",
+ "checked": "2026/12/15 10:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -565,27 +565,6 @@
    "source": "forum"
   },
   {
-   "scenario": "ランダムダンジョン/ハードコア",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-13",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1580742413838712973",
-   "created": "2026-12-11T00:26:00.233000+00:00",
-   "last_active": "2026-12-13",
-   "source": "forum"
-  },
-  {
    "scenario": "冰零は暁を拒む",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -762,7 +741,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1572563962015260772",
    "created": "2026-11-18T10:47:45.370000+00:00",
-   "last_active": "2026-12-12",
+   "last_active": "2026-12-15",
    "source": "forum"
   },
   {
@@ -908,6 +887,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-15",
+   "source": "forum"
+  },
+  {
+   "scenario": "ランダムダンジョン/ハードコア",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-13",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580742413838712973",
+   "created": "2026-12-11T00:26:00.233000+00:00",
+   "last_active": "2026-12-13",
    "source": "forum"
   },
   {
