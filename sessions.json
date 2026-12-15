@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/15 10:32",
- "checked": "2026/12/15 10:32",
+ "updated": "2026/12/15 11:46",
+ "checked": "2026/12/15 11:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -511,7 +511,7 @@
    "source": "forum"
   },
   {
-   "scenario": "高難易度:終末時計の観測者",
+   "scenario": "高難易度:終末時計の観測者 二巡目",
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [
@@ -618,7 +618,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1581327235862765668",
    "created": "2026-12-12T15:09:52.669000+00:00",
-   "last_active": "2026-12-14",
+   "last_active": "2026-12-15",
    "source": "forum"
   },
   {
