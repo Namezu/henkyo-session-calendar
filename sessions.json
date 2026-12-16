@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/16 09:32",
- "checked": "2026/12/16 09:32",
+ "updated": "2026/12/16 10:17",
+ "checked": "2026/12/16 10:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -547,27 +547,6 @@
    "source": "forum"
   },
   {
-   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-15",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "Tobari",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582331397811740702",
-   "created": "2026-12-15T09:40:03.534000+00:00",
-   "last_active": "2026-12-15",
-   "source": "forum"
-  },
-  {
    "scenario": "高難易度:終末時計の観測者 二巡目",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -895,6 +874,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
+   "last_active": "2026-12-15",
+   "source": "forum"
+  },
+  {
+   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-15",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "Tobari",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582331397811740702",
+   "created": "2026-12-15T09:40:03.534000+00:00",
    "last_active": "2026-12-15",
    "source": "forum"
   },
