@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/16 21:17",
- "checked": "2026/12/16 21:17",
+ "updated": "2026/12/16 21:32",
+ "checked": "2026/12/16 21:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -345,7 +345,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1579753929976057906",
    "created": "2026-12-08T06:58:07.315000+00:00",
-   "last_active": "2026-12-15",
+   "last_active": "2026-12-16",
    "source": "forum"
   },
   {
@@ -800,6 +800,27 @@
    "source": "forum"
   },
   {
+   "scenario": "異次元ランダムダンジョン",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-22",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582736048369172580",
+   "created": "2026-12-16T12:27:59.745000+00:00",
+   "last_active": "2026-12-16",
+   "source": "forum"
+  },
+  {
    "scenario": "混沌の遺跡 第2卓",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -897,7 +918,7 @@
    "open": true,
    "suriawase": false,
    "ongoing": false,
-   "gm": "しえすた",
+   "gm": "Tobari",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1582331397811740702",
    "created": "2026-12-15T09:40:03.534000+00:00",
@@ -1149,7 +1170,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "しえすた",
+   "gm": "Tobari",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580910940222922812",
    "created": "2026-12-11T11:35:40.054000+00:00",
