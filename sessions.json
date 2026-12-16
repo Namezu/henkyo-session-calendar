@@ -1,15 +1,21 @@
 {
- "updated": "2026/12/16 17:46",
- "checked": "2026/12/16 17:46",
+ "updated": "2026/12/16 18:32",
+ "checked": "2026/12/16 18:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
-   "scenario": "何かやる",
+   "scenario": "砂中の魔獣",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
-   "open": false,
-   "suriawase": true,
+   "dates": [
+    {
+     "date": "2026-12-20",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
