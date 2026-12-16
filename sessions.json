@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/16 10:17",
- "checked": "2026/12/16 10:17",
+ "updated": "2026/12/16 10:32",
+ "checked": "2026/12/16 10:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -16,27 +16,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1582365756560244880",
    "created": "2026-12-15T11:56:35.298000+00:00",
    "last_active": "2026-12-15",
-   "source": "forum"
-  },
-  {
-   "scenario": "千貌の魔女(高難易度) 第二陣",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-14",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1570096849174528110",
-   "created": "2026-11-11T15:24:19.832000+00:00",
-   "last_active": "2026-12-14",
    "source": "forum"
   },
   {
@@ -97,7 +76,7 @@
    "source": "forum"
   },
   {
-   "scenario": "竜の心ギルドシナリオ",
+   "scenario": "偽りの薬、竜の翼に乗って",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
    "dates": [
@@ -114,7 +93,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1573600996599267428",
    "created": "2026-11-21T07:28:33.682000+00:00",
-   "last_active": "2026-12-15",
+   "last_active": "2026-12-16",
    "source": "forum"
   },
   {
@@ -875,6 +854,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-15",
+   "source": "forum"
+  },
+  {
+   "scenario": "千貌の魔女(高難易度) 第二陣",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-14",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1570096849174528110",
+   "created": "2026-11-11T15:24:19.832000+00:00",
+   "last_active": "2026-12-14",
    "source": "forum"
   },
   {
