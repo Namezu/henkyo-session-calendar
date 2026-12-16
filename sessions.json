@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/16 19:31",
- "checked": "2026/12/16 19:31",
+ "updated": "2026/12/16 19:46",
+ "checked": "2026/12/16 19:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -25,7 +25,7 @@
    "source": "forum"
   },
   {
-   "scenario": "プロトxxx討滅戦 第2卓",
+   "scenario": "オメガ討滅戦 第2卓",
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [
@@ -103,7 +103,7 @@
    "source": "forum"
   },
   {
-   "scenario": "プロトxxx討滅戦 第1卓",
+   "scenario": "オメガ討滅戦 第1卓",
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [
@@ -859,7 +859,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
-   "last_active": "2026-12-15",
+   "last_active": "2026-12-16",
    "source": "forum"
   },
   {
