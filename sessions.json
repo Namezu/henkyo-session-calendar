@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/16 23:32",
- "checked": "2026/12/16 23:32",
+ "updated": "2026/12/17 00:02",
+ "checked": "2026/12/17 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -1747,17 +1747,29 @@
     {
      "date": "2026-11-16",
      "start": "21:00",
-     "end": "24:00"
+     "end": "24:00",
+     "held": true
     },
     {
      "date": "2026-11-25",
+     "start": "21:00",
+     "end": "24:00",
+     "held": true
+    },
+    {
+     "date": "2027-11-16",
+     "start": "21:00",
+     "end": "24:00"
+    },
+    {
+     "date": "2027-11-25",
      "start": "21:00",
      "end": "24:00"
     }
    ],
    "open": false,
    "suriawase": false,
-   "ongoing": false,
+   "ongoing": true,
    "gm": "カテナドルグ",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561308884097040474",
@@ -5927,17 +5939,29 @@
     {
      "date": "2026-12-13",
      "start": null,
-     "end": null
+     "end": null,
+     "held": true
     },
     {
      "date": "2026-12-14",
+     "start": null,
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2027-12-13",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2027-12-14",
      "start": null,
      "end": null
     }
    ],
    "open": false,
    "suriawase": false,
-   "ongoing": false,
+   "ongoing": true,
    "gm": "豆の塩ゆで",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561330939454296135",
