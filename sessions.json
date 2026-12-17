@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/17 21:46",
- "checked": "2026/12/17 21:46",
+ "updated": "2026/12/18 00:02",
+ "checked": "2026/12/18 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5538,27 +5538,6 @@
    "source": "forum"
   },
   {
-   "scenario": "魔女の館",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-22",
-     "start": "10:00",
-     "end": "14:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "taku",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1528444489482506420",
-   "created": "2026-07-19T16:52:43.418000+00:00",
-   "last_active": "2026-08-22",
-   "source": "forum"
-  },
-  {
    "scenario": "獰猛な植物園",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -6223,6 +6202,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "魔女の館",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-22",
+     "start": "10:00",
+     "end": "14:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "taku",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1528444489482506420",
+   "created": "2026-07-19T16:52:43.418000+00:00",
+   "last_active": "2026-08-22",
    "source": "forum"
   },
   {
