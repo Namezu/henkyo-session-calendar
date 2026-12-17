@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/18 00:47",
- "checked": "2026/12/18 00:47",
+ "updated": "2026/12/18 01:02",
+ "checked": "2026/12/18 01:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -202,27 +202,6 @@
    "source": "forum"
   },
   {
-   "scenario": "迷子の流星",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-17",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1559134820720975932",
-   "created": "2026-10-12T09:25:08.584000+00:00",
-   "last_active": "2026-12-17",
-   "source": "forum"
-  },
-  {
    "scenario": "三光を司る妖精 第一陣",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -345,21 +324,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1563105883267928216",
    "created": "2026-10-23T08:24:43.674000+00:00",
-   "last_active": "2026-12-17",
-   "source": "forum"
-  },
-  {
-   "scenario": "なにかやります",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [],
-   "open": true,
-   "suriawase": true,
-   "ongoing": false,
-   "gm": "くらり",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582796373634580580",
-   "created": "2026-12-16T16:27:42.409000+00:00",
    "last_active": "2026-12-17",
    "source": "forum"
   },
@@ -932,6 +896,42 @@
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
    "last_active": "2026-12-18",
+   "source": "forum"
+  },
+  {
+   "scenario": "なにかやります",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582796373634580580",
+   "created": "2026-12-16T16:27:42.409000+00:00",
+   "last_active": "2026-12-17",
+   "source": "forum"
+  },
+  {
+   "scenario": "迷子の流星",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-17",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1559134820720975932",
+   "created": "2026-10-12T09:25:08.584000+00:00",
+   "last_active": "2026-12-17",
    "source": "forum"
   },
   {
