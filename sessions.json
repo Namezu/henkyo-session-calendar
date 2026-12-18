@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/19 01:47",
- "checked": "2026/12/19 01:47",
+ "updated": "2026/12/19 02:32",
+ "checked": "2026/12/19 02:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -95,7 +95,7 @@
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
    "dates": [],
-   "open": false,
+   "open": true,
    "suriawase": true,
    "ongoing": false,
    "gm": "ミキサ",
@@ -228,7 +228,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
    "created": "2026-12-11T16:59:47.483000+00:00",
-   "last_active": "2026-12-18",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
@@ -297,7 +297,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1571083792016351242",
    "created": "2026-11-14T08:46:05.342000+00:00",
-   "last_active": "2026-12-12",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
