@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/19 05:47",
- "checked": "2026/12/19 05:47",
+ "updated": "2026/12/19 06:03",
+ "checked": "2026/12/19 06:03",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -391,6 +391,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1579691578832986183",
    "created": "2026-12-08T02:50:21.644000+00:00",
    "last_active": "2026-12-18",
+   "source": "forum"
+  },
+  {
+   "scenario": "夢のダンジョン～年末年始スペシャル",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "taku",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1583586540448129175",
+   "created": "2026-12-18T20:47:32.858000+00:00",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
