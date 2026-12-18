@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/18 23:02",
- "checked": "2026/12/18 23:02",
+ "updated": "2026/12/19 00:02",
+ "checked": "2026/12/19 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5538,27 +5538,6 @@
    "source": "forum"
   },
   {
-   "scenario": "戦々恐々、最恐トリオ",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-23",
-     "start": "15:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1529120259573944471",
-   "created": "2026-07-21T13:37:59.563000+00:00",
-   "last_active": "2026-08-23",
-   "source": "forum"
-  },
-  {
    "scenario": "獰猛な植物園",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -6254,6 +6233,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "戦々恐々、最恐トリオ",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-23",
+     "start": "15:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1529120259573944471",
+   "created": "2026-07-21T13:37:59.563000+00:00",
+   "last_active": "2026-08-23",
    "source": "forum"
   },
   {
