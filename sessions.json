@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/19 00:02",
- "checked": "2026/12/19 00:02",
+ "updated": "2026/12/19 00:14",
+ "checked": "2026/12/19 00:14",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -836,27 +836,6 @@
    "source": "forum"
   },
   {
-   "scenario": "混沌の遺跡 第2卓",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1568896377810067528",
-   "created": "2026-11-08T07:54:05.155000+00:00",
-   "last_active": "2026-12-18",
-   "source": "forum"
-  },
-  {
    "scenario": "脅威のデスキャリバードラゴン（高難易度）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -895,6 +874,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561704452589621288",
    "created": "2026-10-19T11:35:56.563000+00:00",
+   "last_active": "2026-12-18",
+   "source": "forum"
+  },
+  {
+   "scenario": "混沌の遺跡 第2卓",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-18",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1568896377810067528",
+   "created": "2026-11-08T07:54:05.155000+00:00",
    "last_active": "2026-12-18",
    "source": "forum"
   },
