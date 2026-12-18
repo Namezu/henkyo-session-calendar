@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/18 19:32",
- "checked": "2026/12/18 19:32",
+ "updated": "2026/12/18 20:02",
+ "checked": "2026/12/18 20:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -703,6 +703,27 @@
    "source": "forum"
   },
   {
+   "scenario": "なんかやる",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-27",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "reiran",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1583437102245355592",
+   "created": "2026-12-18T10:53:44.014000+00:00",
+   "last_active": "2026-12-18",
+   "source": "forum"
+  },
+  {
    "scenario": "ざわめく森のハニーベア",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -832,7 +853,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1568896377810067528",
    "created": "2026-11-08T07:54:05.155000+00:00",
-   "last_active": "2026-12-17",
+   "last_active": "2026-12-18",
    "source": "forum"
   },
   {
