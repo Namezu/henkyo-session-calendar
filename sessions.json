@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/19 00:47",
- "checked": "2026/12/19 00:47",
+ "updated": "2026/12/19 01:02",
+ "checked": "2026/12/19 01:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -21,7 +21,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1582365756560244880",
    "created": "2026-12-15T11:56:35.298000+00:00",
-   "last_active": "2026-12-18",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
@@ -36,6 +36,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583091266655223848",
    "created": "2026-12-17T11:59:30.384000+00:00",
+   "last_active": "2026-12-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "大狩猟祭",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1583513032279982331",
+   "created": "2026-12-18T15:55:27.145000+00:00",
    "last_active": "2026-12-19",
    "source": "forum"
   },
@@ -114,7 +129,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583096330895495308",
    "created": "2026-12-17T12:19:37.793000+00:00",
-   "last_active": "2026-12-18",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
@@ -714,7 +729,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583437102245355592",
    "created": "2026-12-18T10:53:44.014000+00:00",
-   "last_active": "2026-12-18",
+   "last_active": "2026-12-19",
    "source": "forum"
   },
   {
