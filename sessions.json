@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/20 01:47",
- "checked": "2026/12/20 01:47",
+ "updated": "2026/12/20 02:16",
+ "checked": "2026/12/20 02:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -327,7 +327,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1579753929976057906",
    "created": "2026-12-08T06:58:07.315000+00:00",
-   "last_active": "2026-12-17",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -447,7 +447,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1581218564654768250",
    "created": "2026-12-12T07:58:03.434000+00:00",
-   "last_active": "2026-12-18",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -5874,12 +5874,12 @@
      "end": null
     },
     {
-     "date": "2027-01-16",
+     "date": "2027-01-15",
      "start": "21:00",
      "end": null
     },
     {
-     "date": "2027-01-19",
+     "date": "2027-01-16",
      "start": "21:00",
      "end": null
     }
@@ -5891,7 +5891,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1509931191262904360",
    "created": "2026-05-29T14:47:29.162000+00:00",
-   "last_active": "2026-12-19",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -6048,7 +6048,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580926655671701544",
    "created": "2026-12-11T12:38:06.909000+00:00",
-   "last_active": "2026-12-19",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
