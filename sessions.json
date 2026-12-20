@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/20 23:56",
- "checked": "2026/12/20 23:56",
+ "updated": "2026/12/21 00:02",
+ "checked": "2026/12/21 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -960,7 +960,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "Tobari",
+   "gm": "しえすた",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1582331397811740702",
    "created": "2026-12-15T09:40:03.534000+00:00",
@@ -6115,6 +6115,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584038627254738954",
    "created": "2026-12-20T02:43:58.752000+00:00",
+   "last_active": "2026-12-20",
+   "source": "forum"
+  },
+  {
+   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-22",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "しえすた",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1584223665577267241",
+   "created": "2026-12-20T14:59:15.326000+00:00",
    "last_active": "2026-12-20",
    "source": "forum"
   },
