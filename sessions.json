@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/21 00:02",
- "checked": "2026/12/21 00:02",
+ "updated": "2026/12/21 00:17",
+ "checked": "2026/12/21 00:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -217,6 +217,27 @@
    "source": "forum"
   },
   {
+   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-22",
+     "start": "21:30",
+     "end": "24:00"
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "しえすた",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1584226816372117565",
+   "created": "2026-12-20T15:11:46.534000+00:00",
+   "last_active": "2026-12-21",
+   "source": "forum"
+  },
+  {
    "scenario": "竜骸樹",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -411,7 +432,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584108441599737856",
    "created": "2026-12-20T07:21:23.789000+00:00",
-   "last_active": "2026-12-20",
+   "last_active": "2026-12-21",
    "source": "forum"
   },
   {
@@ -511,27 +532,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1562019096927666226",
    "created": "2026-10-20T08:26:13.619000+00:00",
    "last_active": "2026-11-28",
-   "source": "forum"
-  },
-  {
-   "scenario": "凍廊のサンクトゥムCP / 地底湖の悪魔",
-   "reg": "氷原開拓団",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-20",
-     "start": "10:00",
-     "end": "17:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1575490930624954440",
-   "created": "2026-11-26T12:38:29.067000+00:00",
-   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -765,7 +765,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583437102245355592",
    "created": "2026-12-18T10:53:44.014000+00:00",
-   "last_active": "2026-12-20",
+   "last_active": "2026-12-21",
    "source": "forum"
   },
   {
@@ -923,6 +923,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "凍廊のサンクトゥムCP / 地底湖の悪魔",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-20",
+     "start": "10:00",
+     "end": "17:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1575490930624954440",
+   "created": "2026-11-26T12:38:29.067000+00:00",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -6115,27 +6136,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584038627254738954",
    "created": "2026-12-20T02:43:58.752000+00:00",
-   "last_active": "2026-12-20",
-   "source": "forum"
-  },
-  {
-   "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "しえすた",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1584223665577267241",
-   "created": "2026-12-20T14:59:15.326000+00:00",
    "last_active": "2026-12-20",
    "source": "forum"
   },
