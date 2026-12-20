@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/20 21:02",
- "checked": "2026/12/20 21:02",
+ "updated": "2026/12/20 23:17",
+ "checked": "2026/12/20 23:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -758,14 +758,14 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "reiran",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583437102245355592",
    "created": "2026-12-18T10:53:44.014000+00:00",
-   "last_active": "2026-12-19",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
@@ -960,7 +960,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "しえすた",
+   "gm": "Tobari",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1582331397811740702",
    "created": "2026-12-15T09:40:03.534000+00:00",
@@ -1374,7 +1374,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "しえすた",
+   "gm": "Tobari",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580910940222922812",
    "created": "2026-12-11T11:35:40.054000+00:00",
@@ -6039,7 +6039,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1536341101936648293",
    "created": "2026-08-10T11:51:02.539000+00:00",
-   "last_active": "2026-12-13",
+   "last_active": "2026-12-20",
    "source": "forum"
   },
   {
