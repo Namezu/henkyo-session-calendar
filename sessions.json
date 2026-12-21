@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/21 20:17",
- "checked": "2026/12/21 20:17",
+ "updated": "2026/12/21 22:31",
+ "checked": "2026/12/21 22:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -326,7 +326,7 @@
    "reg": "ピースメイカー",
    "reg_is_name": false,
    "dates": [],
-   "open": true,
+   "open": false,
    "suriawase": true,
    "ongoing": false,
    "gm": "taku",
@@ -460,9 +460,15 @@
    "scenario": "夢の闘技場～戦場のアイドル",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-07",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "taku",
    "gm_active": true,
