@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/22 06:32",
- "checked": "2026/12/22 06:32",
+ "updated": "2026/12/22 07:32",
+ "checked": "2026/12/22 07:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -837,9 +837,15 @@
    "scenario": "運命嗤う狂い道化",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-29",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": true,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "reiran",
    "gm_active": true,
