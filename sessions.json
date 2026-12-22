@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/22 23:46",
- "checked": "2026/12/22 23:46",
+ "updated": "2026/12/23 00:02",
+ "checked": "2026/12/23 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5281,27 +5281,6 @@
    "source": "forum"
   },
   {
-   "scenario": "冥界直通！超弩級爆走轢殺列車現る",
-   "reg": "アリアンロッド2E",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-09-20",
-     "start": "13:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1530245512157069373",
-   "created": "2026-07-24T16:09:20.685000+00:00",
-   "last_active": "2026-09-20",
-   "source": "forum"
-  },
-  {
    "scenario": "暗躍する魔術師",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -5677,27 +5656,6 @@
    "source": "forum"
   },
   {
-   "scenario": "魔女の館(高難易度)",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-29",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "taku",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1530522110974365787",
-   "created": "2026-07-25T10:28:26.982000+00:00",
-   "last_active": "2026-08-30",
-   "source": "forum"
-  },
-  {
    "scenario": "人を暴くモノ（初心者歓迎）",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -6031,27 +5989,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1531299318563340590",
    "created": "2026-07-27T13:56:47.711000+00:00",
    "last_active": "2026-08-07",
-   "source": "forum"
-  },
-  {
-   "scenario": "北方に潜む妖魔",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-01",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1530257566687301711",
-   "created": "2026-07-24T16:57:14.709000+00:00",
-   "last_active": "2026-08-01",
    "source": "forum"
   },
   {
@@ -6513,6 +6450,69 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "冥界直通！超弩級爆走轢殺列車現る",
+   "reg": "アリアンロッド2E",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-09-20",
+     "start": "13:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1530245512157069373",
+   "created": "2026-07-24T16:09:20.685000+00:00",
+   "last_active": "2026-09-20",
+   "source": "forum"
+  },
+  {
+   "scenario": "魔女の館(高難易度)",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-29",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "taku",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1530522110974365787",
+   "created": "2026-07-25T10:28:26.982000+00:00",
+   "last_active": "2026-08-30",
+   "source": "forum"
+  },
+  {
+   "scenario": "北方に潜む妖魔",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-01",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1530257566687301711",
+   "created": "2026-07-24T16:57:14.709000+00:00",
+   "last_active": "2026-08-01",
    "source": "forum"
   },
   {
