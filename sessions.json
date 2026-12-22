@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/22 16:46",
- "checked": "2026/12/22 16:46",
+ "updated": "2026/12/22 18:32",
+ "checked": "2026/12/22 18:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -304,9 +304,15 @@
    "scenario": "夢の闘技場～ヴァンパイアの主",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-12",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "taku",
    "gm_active": true,
