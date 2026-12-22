@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/22 22:32",
- "checked": "2026/12/22 22:32",
+ "updated": "2026/12/22 22:47",
+ "checked": "2026/12/22 22:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -151,6 +151,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1581699053211615342",
    "created": "2026-12-13T15:47:20.833000+00:00",
    "last_active": "2026-12-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "彷徨者セッティング",
+   "reg": "アビスウォーカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1584928762687127762",
+   "created": "2026-12-22T13:41:03.577000+00:00",
+   "last_active": "2026-12-22",
    "source": "forum"
   },
   {
@@ -417,6 +432,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1583586540448129175",
    "created": "2026-12-18T20:47:32.858000+00:00",
+   "last_active": "2026-12-22",
+   "source": "forum"
+  },
+  {
+   "scenario": "追放者セッティング",
+   "reg": "アビスウォーカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "カピ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1584929397893242991",
+   "created": "2026-12-22T13:43:35.022000+00:00",
    "last_active": "2026-12-22",
    "source": "forum"
   },
