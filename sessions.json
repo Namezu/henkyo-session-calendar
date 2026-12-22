@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/23 01:16",
- "checked": "2026/12/23 01:16",
+ "updated": "2026/12/23 01:32",
+ "checked": "2026/12/23 01:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -891,27 +891,6 @@
    "source": "forum"
   },
   {
-   "scenario": "異次元ランダムダンジョン",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridotite",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582736048369172580",
-   "created": "2026-12-16T12:27:59.745000+00:00",
-   "last_active": "2026-12-22",
-   "source": "forum"
-  },
-  {
    "scenario": "信仰の解放",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -951,6 +930,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "異次元ランダムダンジョン",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-22",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridotite",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582736048369172580",
+   "created": "2026-12-16T12:27:59.745000+00:00",
+   "last_active": "2026-12-22",
    "source": "forum"
   },
   {
