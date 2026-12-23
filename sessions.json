@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/23 09:46",
- "checked": "2026/12/23 09:46",
+ "updated": "2026/12/23 11:02",
+ "checked": "2026/12/23 11:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -368,7 +368,7 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "むむこ",
