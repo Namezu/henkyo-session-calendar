@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/23 21:17",
- "checked": "2026/12/23 21:17",
+ "updated": "2026/12/24 00:03",
+ "checked": "2026/12/24 00:03",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5698,27 +5698,6 @@
    "source": "forum"
   },
   {
-   "scenario": "三界を統べる王の王",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-28",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1530782448336765049",
-   "created": "2026-07-26T03:42:56.246000+00:00",
-   "last_active": "2026-08-29",
-   "source": "forum"
-  },
-  {
    "scenario": "幻想ダンジョン3（ランダムダンジョン形式）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5736,27 +5715,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1533132728248307862",
    "created": "2026-08-01T15:22:06.643000+00:00",
-   "last_active": "2026-08-25",
-   "source": "forum"
-  },
-  {
-   "scenario": "戦々恐々、最恐トリオ",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-24",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1530925179285278870",
-   "created": "2026-07-26T13:10:05.956000+00:00",
    "last_active": "2026-08-25",
    "source": "forum"
   },
@@ -6471,6 +6429,48 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "三界を統べる王の王",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-28",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1530782448336765049",
+   "created": "2026-07-26T03:42:56.246000+00:00",
+   "last_active": "2026-08-29",
+   "source": "forum"
+  },
+  {
+   "scenario": "戦々恐々、最恐トリオ",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-24",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1530925179285278870",
+   "created": "2026-07-26T13:10:05.956000+00:00",
+   "last_active": "2026-08-25",
    "source": "forum"
   },
   {
