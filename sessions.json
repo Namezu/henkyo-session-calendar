@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/24 23:46",
- "checked": "2026/12/24 23:46",
+ "updated": "2026/12/25 00:02",
+ "checked": "2026/12/25 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -4157,27 +4157,6 @@
    "source": "forum"
   },
   {
-   "scenario": "マスタリング手法公開企画/月に導かれて（初心者歓迎）",
-   "reg": "アリアンロッド2E",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-10-13",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531286994582245466",
-   "created": "2026-07-27T13:07:49.445000+00:00",
-   "last_active": "2026-10-13",
-   "source": "forum"
-  },
-  {
    "scenario": "幻の空中庭園 （高難易度2）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5677,27 +5656,6 @@
    "source": "forum"
   },
   {
-   "scenario": "人を暴くモノ（初心者歓迎）",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-27",
-     "start": "21:00",
-     "end": "25:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531309461963149322",
-   "created": "2026-07-27T14:37:06.086000+00:00",
-   "last_active": "2026-08-28",
-   "source": "forum"
-  },
-  {
    "scenario": "幻想ダンジョン3（ランダムダンジョン形式）",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5779,27 +5737,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1536011776439615498",
    "created": "2026-08-09T14:02:25.222000+00:00",
    "last_active": "2026-08-15",
-   "source": "forum"
-  },
-  {
-   "scenario": "依頼板の向こう側（初心者歓迎）",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-17",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531271795942887546",
-   "created": "2026-07-27T12:07:25.807000+00:00",
-   "last_active": "2026-08-18",
    "source": "forum"
   },
   {
@@ -5947,27 +5884,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1533032211475861504",
    "created": "2026-08-01T08:42:41.577000+00:00",
    "last_active": "2026-08-12",
-   "source": "forum"
-  },
-  {
-   "scenario": "ランダムダンジョン･ダブルシャドウズ",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-07",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531299318563340590",
-   "created": "2026-07-27T13:56:47.711000+00:00",
-   "last_active": "2026-08-07",
    "source": "forum"
   },
   {
@@ -6444,6 +6360,90 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "マスタリング手法公開企画/月に導かれて（初心者歓迎）",
+   "reg": "アリアンロッド2E",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-10-13",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531286994582245466",
+   "created": "2026-07-27T13:07:49.445000+00:00",
+   "last_active": "2026-10-13",
+   "source": "forum"
+  },
+  {
+   "scenario": "人を暴くモノ（初心者歓迎）",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-27",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531309461963149322",
+   "created": "2026-07-27T14:37:06.086000+00:00",
+   "last_active": "2026-08-28",
+   "source": "forum"
+  },
+  {
+   "scenario": "依頼板の向こう側（初心者歓迎）",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-17",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531271795942887546",
+   "created": "2026-07-27T12:07:25.807000+00:00",
+   "last_active": "2026-08-18",
+   "source": "forum"
+  },
+  {
+   "scenario": "ランダムダンジョン･ダブルシャドウズ",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-07",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531299318563340590",
+   "created": "2026-07-27T13:56:47.711000+00:00",
+   "last_active": "2026-08-07",
    "source": "forum"
   },
   {
