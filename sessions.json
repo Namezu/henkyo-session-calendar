@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/24 12:46",
- "checked": "2026/12/24 12:46",
+ "updated": "2026/12/24 13:47",
+ "checked": "2026/12/24 13:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -297,7 +297,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584891602416173198",
    "created": "2026-12-22T11:13:23.878000+00:00",
-   "last_active": "2026-12-22",
+   "last_active": "2026-12-24",
    "source": "forum"
   },
   {
@@ -6185,6 +6185,21 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584038627254738954",
    "created": "2026-12-20T02:43:58.752000+00:00",
+   "last_active": "2026-12-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "暴れん坊タイクーン！　～天下御免の世直し道中",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "水樹",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1585515472932044871",
+   "created": "2026-12-24T04:32:26.200000+00:00",
    "last_active": "2026-12-24",
    "source": "forum"
   },
