@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/25 06:16",
- "checked": "2026/12/25 06:16",
+ "updated": "2026/12/25 06:32",
+ "checked": "2026/12/25 06:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -340,9 +340,15 @@
    "scenario": "凍廊のサンクトゥムCP / テザラの子",
    "reg": "氷原開拓団",
    "reg_is_name": false,
-   "dates": [],
-   "open": true,
-   "suriawase": true,
+   "dates": [
+    {
+     "date": "2027-01-09",
+     "start": "22:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
    "ongoing": false,
    "gm": "カテナドルグ",
    "gm_active": true,
