@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 01:16",
- "checked": "2026/12/26 01:16",
+ "updated": "2026/12/26 01:32",
+ "checked": "2026/12/26 01:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -166,6 +166,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
    "created": "2026-12-11T16:59:47.483000+00:00",
    "last_active": "2026-12-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "羊魔の砦第2陣",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1586057582852968590",
+   "created": "2026-12-25T16:26:35.277000+00:00",
+   "last_active": "2026-12-26",
    "source": "forum"
   },
   {
@@ -511,7 +526,7 @@
    "reg_is_name": false,
    "dates": [
     {
-     "date": "2026-12-31",
+     "date": "2027-01-01",
      "start": "21:00",
      "end": null
     }
