@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/25 23:02",
- "checked": "2026/12/25 23:02",
+ "updated": "2026/12/26 00:02",
+ "checked": "2026/12/26 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -6324,6 +6324,27 @@
    "source": "forum"
   },
   {
+   "scenario": "ヘルパゴス",
+   "reg": null,
+   "reg_is_name": true,
+   "dates": [
+    {
+     "date": "2026-08-27",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピでしかない",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
+   "created": "2026-08-27T11:02:01.907000+00:00",
+   "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
    "scenario": "紅翔",
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
@@ -6352,27 +6373,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1531650575111028736",
    "created": "2026-07-28T13:12:33.798000+00:00",
    "last_active": "2026-09-02",
-   "source": "forum"
-  },
-  {
-   "scenario": "ヘルパゴス",
-   "reg": null,
-   "reg_is_name": true,
-   "dates": [
-    {
-     "date": "2026-08-27",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピでしかない",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
-   "created": "2026-08-27T11:02:01.907000+00:00",
-   "last_active": "2026-08-27",
    "source": "forum"
   },
   {
