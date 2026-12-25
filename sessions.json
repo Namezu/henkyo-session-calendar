@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 02:02",
- "checked": "2026/12/26 02:02",
+ "updated": "2026/12/26 02:16",
+ "checked": "2026/12/26 02:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -108,7 +108,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1576233853897416865",
    "created": "2026-11-28T13:50:35.778000+00:00",
-   "last_active": "2026-12-24",
+   "last_active": "2026-12-26",
    "source": "forum"
   },
   {
@@ -307,6 +307,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1579753929976057906",
    "created": "2026-12-08T06:58:07.315000+00:00",
    "last_active": "2026-12-24",
+   "source": "forum"
+  },
+  {
+   "scenario": "魔族の求道者",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "ななさか ときわ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1586067368335908965",
+   "created": "2026-12-25T17:05:28.318000+00:00",
+   "last_active": "2026-12-26",
    "source": "forum"
   },
   {
