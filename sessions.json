@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/27 01:46",
- "checked": "2026/12/27 01:46",
+ "updated": "2026/12/27 02:02",
+ "checked": "2026/12/27 02:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -205,7 +205,7 @@
    "source": "forum"
   },
   {
-   "scenario": "夕食の食材が足りないんや、一狩行ってきてや",
+   "scenario": "天球儀シナリオ",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
    "dates": [
@@ -218,11 +218,12 @@
     {
      "date": "2026-12-26",
      "start": "21:00",
-     "end": "24:00"
+     "end": "24:00",
+     "held": true
     }
    ],
    "open": false,
-   "suriawase": false,
+   "suriawase": true,
    "ongoing": false,
    "gm": "taku",
    "gm_active": true,
