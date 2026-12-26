@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/27 04:46",
- "checked": "2026/12/27 04:46",
+ "updated": "2026/12/27 05:02",
+ "checked": "2026/12/27 05:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -145,27 +145,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1584928762687127762",
    "created": "2026-12-22T13:41:03.577000+00:00",
    "last_active": "2026-12-22",
-   "source": "forum"
-  },
-  {
-   "scenario": "三光を司る妖精 第一陣",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-24",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "DIOS",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
-   "created": "2026-12-11T16:59:47.483000+00:00",
-   "last_active": "2026-12-24",
    "source": "forum"
   },
   {
@@ -983,6 +962,69 @@
    "source": "forum"
   },
   {
+   "scenario": "嵐の地",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-18",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1583096330895495308",
+   "created": "2026-12-17T12:19:37.793000+00:00",
+   "last_active": "2026-12-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "異次元ランダムダンジョン",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-22",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582736048369172580",
+   "created": "2026-12-16T12:27:59.745000+00:00",
+   "last_active": "2026-12-22",
+   "source": "forum"
+  },
+  {
+   "scenario": "紅蓮の詩人",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-21",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1581327235862765668",
+   "created": "2026-12-12T15:09:52.669000+00:00",
+   "last_active": "2026-12-21",
+   "source": "forum"
+  },
+  {
    "scenario": "異次元ランダムダンジョン",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -993,7 +1035,7 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "peridot",
@@ -1001,6 +1043,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1586242215275925585",
    "created": "2026-12-26T04:40:15.077000+00:00",
    "last_active": "2026-12-26",
+   "source": "forum"
+  },
+  {
+   "scenario": "三光を司る妖精 第一陣",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-24",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "DIOS",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1580992508651901008",
+   "created": "2026-12-11T16:59:47.483000+00:00",
+   "last_active": "2026-12-24",
    "source": "forum"
   },
   {
@@ -1109,27 +1172,6 @@
    "source": "forum"
   },
   {
-   "scenario": "異次元ランダムダンジョン",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-22",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582736048369172580",
-   "created": "2026-12-16T12:27:59.745000+00:00",
-   "last_active": "2026-12-22",
-   "source": "forum"
-  },
-  {
    "scenario": "聖ハルモニア学園 地下遺跡探索録 ― ランダムダンジョン ―",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -1169,27 +1211,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1571163697638936637",
    "created": "2026-11-14T14:03:36.327000+00:00",
    "last_active": "2026-12-22",
-   "source": "forum"
-  },
-  {
-   "scenario": "紅蓮の詩人",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-21",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1581327235862765668",
-   "created": "2026-12-12T15:09:52.669000+00:00",
-   "last_active": "2026-12-21",
    "source": "forum"
   },
   {
@@ -1298,27 +1319,6 @@
    "source": "forum"
   },
   {
-   "scenario": "嵐の地",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-18",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1583096330895495308",
-   "created": "2026-12-17T12:19:37.793000+00:00",
-   "last_active": "2026-12-19",
-   "source": "forum"
-  },
-  {
    "scenario": "ここで寝る",
    "reg": "アビスウォーカー",
    "reg_is_name": false,
@@ -1378,21 +1378,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1579469769550069851",
    "created": "2026-12-07T12:08:58.190000+00:00",
-   "last_active": "2026-12-17",
-   "source": "forum"
-  },
-  {
-   "scenario": "なにかやります",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [],
-   "open": true,
-   "suriawase": true,
-   "ongoing": false,
-   "gm": "くらり",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582796373634580580",
-   "created": "2026-12-16T16:27:42.409000+00:00",
    "last_active": "2026-12-17",
    "source": "forum"
   },
@@ -34637,12 +34622,6 @@
    "title": "調整【氷原開拓団】ゆきが、きれい。",
    "url": "https://discord.com/channels/1001833522723561593/1582766884011643051",
    "gm": "Mizshiro",
-   "open": true
-  },
-  {
-   "title": "爆発【ミスリルクレスト】この卓は存在しません。",
-   "url": "https://discord.com/channels/1001833522723561593/1573601838274711592",
-   "gm": "よし/やっぴー",
    "open": true
   }
  ]
