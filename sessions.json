@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 23:46",
- "checked": "2026/12/26 23:46",
+ "updated": "2026/12/27 00:02",
+ "checked": "2026/12/27 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -2253,29 +2253,17 @@
     {
      "date": "2026-11-16",
      "start": "21:00",
-     "end": "24:00",
-     "held": true
-    },
-    {
-     "date": "2026-11-25",
-     "start": "21:00",
-     "end": "24:00",
-     "held": true
-    },
-    {
-     "date": "2027-11-16",
-     "start": "21:00",
      "end": "24:00"
     },
     {
-     "date": "2027-11-25",
+     "date": "2026-11-25",
      "start": "21:00",
      "end": "24:00"
     }
    ],
    "open": false,
    "suriawase": false,
-   "ongoing": true,
+   "ongoing": false,
    "gm": "カテナドルグ",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561308884097040474",
@@ -5804,27 +5792,6 @@
    "source": "forum"
   },
   {
-   "scenario": "ランダムダンジョン NIGHTREIGN EDITION＊ベータテスト版",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-23",
-     "start": "20:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "むむこ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1531854594483814440",
-   "created": "2026-07-29T02:43:15.807000+00:00",
-   "last_active": "2026-08-23",
-   "source": "forum"
-  },
-  {
    "scenario": "依頼板の向こう側（初心者歓迎）",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -6467,6 +6434,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "ランダムダンジョン NIGHTREIGN EDITION＊ベータテスト版",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-23",
+     "start": "20:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "むむこ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1531854594483814440",
+   "created": "2026-07-29T02:43:15.807000+00:00",
+   "last_active": "2026-08-23",
    "source": "forum"
   },
   {
