@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 15:46",
- "checked": "2026/12/26 15:46",
+ "updated": "2026/12/26 16:16",
+ "checked": "2026/12/26 16:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -201,7 +201,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1579454393651302532",
    "created": "2026-12-07T11:07:52.290000+00:00",
-   "last_active": "2026-12-20",
+   "last_active": "2026-12-26",
    "source": "forum"
   },
   {
@@ -6209,7 +6209,7 @@
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
    "dates": [],
-   "open": true,
+   "open": false,
    "suriawase": true,
    "ongoing": false,
    "gm": "水樹",
