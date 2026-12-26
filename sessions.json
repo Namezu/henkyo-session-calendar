@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 19:02",
- "checked": "2026/12/26 19:02",
+ "updated": "2026/12/26 19:16",
+ "checked": "2026/12/26 19:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -343,6 +343,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1578654286450139176",
    "created": "2026-12-05T06:08:31.868000+00:00",
    "last_active": "2026-12-25",
+   "source": "forum"
+  },
+  {
+   "scenario": "暗黒方界邪神、現る 第2卓",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2027-01-30",
+     "start": "14:00",
+     "end": "18:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1586325416103256170",
+   "created": "2026-12-26T10:10:51.700000+00:00",
+   "last_active": "2026-12-26",
    "source": "forum"
   },
   {
@@ -689,12 +710,18 @@
    "source": "forum"
   },
   {
-   "scenario": "暗黒方界邪神、現る",
+   "scenario": "暗黒方界邪神、現る 第1卓",
    "reg": "ピースメイカー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-14",
+     "start": "21:00",
+     "end": "25:00"
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "dabdab",
    "gm_active": true,
