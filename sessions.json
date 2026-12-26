@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 12:02",
- "checked": "2026/12/26 12:02",
+ "updated": "2026/12/26 12:46",
+ "checked": "2026/12/26 12:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -458,8 +458,8 @@
    "dates": [
     {
      "date": "2026-12-28",
-     "start": null,
-     "end": null
+     "start": "14:00",
+     "end": "17:00"
     }
    ],
    "open": true,
