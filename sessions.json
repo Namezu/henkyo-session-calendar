@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/26 16:31",
- "checked": "2026/12/26 16:31",
+ "updated": "2026/12/26 17:02",
+ "checked": "2026/12/26 17:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -6208,9 +6208,20 @@
    "scenario": "暴れん坊タイクーン！　～天下御免の世直し道中",
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-26",
+     "start": "21:00",
+     "end": null
+    },
+    {
+     "date": "2027-01-30",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": false,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "水樹",
    "gm_active": true,
