@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/27 04:32",
- "checked": "2026/12/27 04:32",
+ "updated": "2026/12/27 04:46",
+ "checked": "2026/12/27 04:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -558,27 +558,6 @@
    "source": "forum"
   },
   {
-   "scenario": "異次元ランダムダンジョン",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-26",
-     "start": "14:30",
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1586242215275925585",
-   "created": "2026-12-26T04:40:15.077000+00:00",
-   "last_active": "2026-12-26",
-   "source": "forum"
-  },
-  {
    "scenario": "高難易度:終末時計の観測者 二巡目",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -1000,6 +979,27 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
+   "last_active": "2026-12-26",
+   "source": "forum"
+  },
+  {
+   "scenario": "異次元ランダムダンジョン",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-26",
+     "start": "14:30",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1586242215275925585",
+   "created": "2026-12-26T04:40:15.077000+00:00",
    "last_active": "2026-12-26",
    "source": "forum"
   },
