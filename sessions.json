@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/27 13:47",
- "checked": "2026/12/27 13:47",
+ "updated": "2026/12/27 14:47",
+ "checked": "2026/12/27 14:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -895,7 +895,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1585262479380848673",
    "created": "2026-12-23T11:47:07.837000+00:00",
-   "last_active": "2026-12-23",
+   "last_active": "2026-12-27",
    "source": "forum"
   },
   {
@@ -6170,15 +6170,21 @@
    "scenario": "Ex.「Academy Interlude」",
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-04",
+     "start": "21:00",
+     "end": null
+    }
+   ],
    "open": true,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "カピでしかない",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580926655671701544",
    "created": "2026-12-11T12:38:06.909000+00:00",
-   "last_active": "2026-12-25",
+   "last_active": "2026-12-27",
    "source": "forum"
   },
   {
@@ -6208,7 +6214,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584038627254738954",
    "created": "2026-12-20T02:43:58.752000+00:00",
-   "last_active": "2026-12-24",
+   "last_active": "2026-12-27",
    "source": "forum"
   },
   {
@@ -6234,7 +6240,28 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1585515472932044871",
    "created": "2026-12-24T04:32:26.200000+00:00",
-   "last_active": "2026-12-26",
+   "last_active": "2026-12-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "Ex.「Academy Interlude」",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2027-01-06",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピでしかない",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1586619526722887700",
+   "created": "2026-12-27T05:39:33.136000+00:00",
+   "last_active": "2026-12-27",
    "source": "forum"
   },
   {
