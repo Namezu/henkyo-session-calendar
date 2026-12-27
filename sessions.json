@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/27 23:47",
- "checked": "2026/12/27 23:47",
+ "updated": "2026/12/28 00:02",
+ "checked": "2026/12/28 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -4627,27 +4627,6 @@
    "source": "forum"
   },
   {
-   "scenario": "白銀に咲く命の花",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-10-06",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1532167123172987080",
-   "created": "2026-07-29T23:25:08.453000+00:00",
-   "last_active": "2026-10-07",
-   "source": "forum"
-  },
-  {
    "scenario": "一輪の先に咲く約束",
    "reg": "氷原開拓団",
    "reg_is_name": false,
@@ -5520,45 +5499,6 @@
    "source": "forum"
   },
   {
-   "scenario": "四種混合TRPG",
-   "reg": "アリアンロッド2E",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-09-08",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-09",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-13",
-     "start": "21:00",
-     "end": null,
-     "held": true
-    },
-    {
-     "date": "2026-09-18",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridot",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1532056216828645578",
-   "created": "2026-07-29T16:04:26.320000+00:00",
-   "last_active": "2026-09-19",
-   "source": "forum"
-  },
-  {
    "scenario": "エリン至高の極上グルメ十選:ディザスター\"ギガント\"クラーケン編 第3卓",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -5934,27 +5874,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1533848594153603072",
    "created": "2026-08-03T14:46:42.375000+00:00",
    "last_active": "2026-08-16",
-   "source": "forum"
-  },
-  {
-   "scenario": "幻想ダンジョン2（ランダムダンジョン形式） 幻想ダンジョン1",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-15",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1532042347225944085",
-   "created": "2026-07-29T15:09:19.549000+00:00",
-   "last_active": "2026-08-15",
    "source": "forum"
   },
   {
@@ -6517,6 +6436,87 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "白銀に咲く命の花",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-10-06",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1532167123172987080",
+   "created": "2026-07-29T23:25:08.453000+00:00",
+   "last_active": "2026-10-07",
+   "source": "forum"
+  },
+  {
+   "scenario": "四種混合TRPG",
+   "reg": "アリアンロッド2E",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-09-08",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-09",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-13",
+     "start": "21:00",
+     "end": null,
+     "held": true
+    },
+    {
+     "date": "2026-09-18",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1532056216828645578",
+   "created": "2026-07-29T16:04:26.320000+00:00",
+   "last_active": "2026-09-19",
+   "source": "forum"
+  },
+  {
+   "scenario": "幻想ダンジョン2（ランダムダンジョン形式） 幻想ダンジョン1",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-15",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1532042347225944085",
+   "created": "2026-07-29T15:09:19.549000+00:00",
+   "last_active": "2026-08-15",
    "source": "forum"
   },
   {
