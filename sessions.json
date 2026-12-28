@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/28 23:17",
- "checked": "2026/12/28 23:17",
+ "updated": "2026/12/28 23:32",
+ "checked": "2026/12/28 23:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -6269,6 +6269,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1586619526722887700",
    "created": "2026-12-27T05:39:33.136000+00:00",
    "last_active": "2026-12-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "赦されざる者",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "カピでしかない",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1587113639951863939",
+   "created": "2026-12-28T14:22:58.910000+00:00",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
