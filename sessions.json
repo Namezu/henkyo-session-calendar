@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/28 20:17",
- "checked": "2026/12/28 20:17",
+ "updated": "2026/12/28 20:32",
+ "checked": "2026/12/28 20:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -571,14 +571,14 @@
      "end": null
     }
    ],
-   "open": true,
+   "open": false,
    "suriawase": false,
    "ongoing": false,
    "gm": "ななさか ときわ",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584616661242220786",
    "created": "2026-12-21T17:00:52.794000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
