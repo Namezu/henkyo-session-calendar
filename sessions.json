@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/28 20:02",
- "checked": "2026/12/28 20:02",
+ "updated": "2026/12/28 20:17",
+ "checked": "2026/12/28 20:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -606,9 +606,15 @@
    "scenario": "依頼板の向こう側（初心者歓迎）",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
-   "dates": [],
+   "dates": [
+    {
+     "date": "2027-01-22",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
    "open": true,
-   "suriawase": true,
+   "suriawase": false,
    "ongoing": false,
    "gm": "カテナドルグ",
    "gm_active": true,
