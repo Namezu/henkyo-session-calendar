@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/28 23:32",
- "checked": "2026/12/28 23:32",
+ "updated": "2026/12/28 23:47",
+ "checked": "2026/12/28 23:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -820,7 +820,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1584912737635668059",
    "created": "2026-12-22T12:37:22.907000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -6127,37 +6127,6 @@
    "source": "forum"
   },
   {
-   "scenario": "埋もれた灯",
-   "reg": "アリアンストラテジー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-25",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-26",
-     "start": null,
-     "end": null
-    },
-    {
-     "date": "2026-12-28",
-     "start": null,
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カピでしかない",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1569726073267027979",
-   "created": "2026-11-10T14:50:59.967000+00:00",
-   "last_active": "2026-12-28",
-   "source": "forum"
-  },
-  {
    "scenario": "Ex.「Academy Interlude」",
    "reg": "アリアンストラテジー",
    "reg_is_name": false,
@@ -6283,6 +6252,37 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1587113639951863939",
    "created": "2026-12-28T14:22:58.910000+00:00",
+   "last_active": "2026-12-28",
+   "source": "forum"
+  },
+  {
+   "scenario": "埋もれた灯",
+   "reg": "アリアンストラテジー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-25",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-26",
+     "start": null,
+     "end": null
+    },
+    {
+     "date": "2026-12-28",
+     "start": null,
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カピでしかない",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1569726073267027979",
+   "created": "2026-11-10T14:50:59.967000+00:00",
    "last_active": "2026-12-28",
    "source": "forum"
   },
