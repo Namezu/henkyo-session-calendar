@@ -1,29 +1,8 @@
 {
- "updated": "2026/12/28 18:02",
- "checked": "2026/12/28 18:02",
+ "updated": "2026/12/28 18:46",
+ "checked": "2026/12/28 18:46",
  "guild": "辺境TRPG村",
  "sessions": [
-  {
-   "scenario": "修練:氷の申し子たち",
-   "reg": "氷原開拓団",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-04-27",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "Nn(エヌ)",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1495052336056369265",
-   "created": "2026-04-18T13:24:13.645000+00:00",
-   "last_active": "2026-04-27",
-   "source": "forum"
-  },
   {
    "scenario": "冒険者のくせに生意気だ",
    "reg": "勇者の首を晒せ",
@@ -256,7 +235,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1563105883267928216",
    "created": "2026-10-23T08:24:43.674000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -420,27 +399,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1581218564654768250",
    "created": "2026-12-12T07:58:03.434000+00:00",
    "last_active": "2026-12-26",
-   "source": "forum"
-  },
-  {
-   "scenario": "鉱山洞窟の支配者",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-28",
-     "start": "14:00",
-     "end": "17:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "よし/やっぴー",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1582367196582121542",
-   "created": "2026-12-15T12:02:18.626000+00:00",
-   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -635,7 +593,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1575495849813745664",
    "created": "2026-11-26T12:58:01.893000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -692,7 +650,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1561334271342542948",
    "created": "2026-10-18T11:04:58.476000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -877,7 +835,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1586047065442492597",
    "created": "2026-12-25T15:44:47.731000+00:00",
-   "last_active": "2026-12-27",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -920,6 +878,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-26",
+   "source": "forum"
+  },
+  {
+   "scenario": "鉱山洞窟の支配者",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-28",
+     "start": "14:00",
+     "end": "17:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "よし/やっぴー",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1582367196582121542",
+   "created": "2026-12-15T12:02:18.626000+00:00",
+   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
@@ -6454,6 +6433,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "修練:氷の申し子たち",
+   "reg": "氷原開拓団",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-04-27",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "Nn(エヌ)",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1495052336056369265",
+   "created": "2026-04-18T13:24:13.645000+00:00",
+   "last_active": "2026-04-27",
    "source": "forum"
   },
   {
