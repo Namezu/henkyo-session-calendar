@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/29 02:02",
- "checked": "2026/12/29 02:02",
+ "updated": "2026/12/29 02:17",
+ "checked": "2026/12/29 02:17",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -866,6 +866,27 @@
    "source": "forum"
   },
   {
+   "scenario": "ネームドエネミー討伐RTA!!",
+   "reg": null,
+   "reg_is_name": true,
+   "dates": [
+    {
+     "date": "2026-12-28",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridotite",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1587055877909909617",
+   "created": "2026-12-28T10:33:27.366000+00:00",
+   "last_active": "2026-12-28",
+   "source": "forum"
+  },
+  {
    "scenario": "修練:セルシウスの暇つぶし",
    "reg": "氷原開拓団",
    "reg_is_name": false,
@@ -905,27 +926,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1562019096927666226",
    "created": "2026-10-20T08:26:13.619000+00:00",
    "last_active": "2026-11-28",
-   "source": "forum"
-  },
-  {
-   "scenario": "ネームドエネミー討伐RTA!!",
-   "reg": null,
-   "reg_is_name": true,
-   "dates": [
-    {
-     "date": "2026-12-28",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "peridotite",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1587055877909909617",
-   "created": "2026-12-28T10:33:27.366000+00:00",
-   "last_active": "2026-12-28",
    "source": "forum"
   },
   {
