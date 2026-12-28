@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/28 11:17",
- "checked": "2026/12/28 11:17",
+ "updated": "2026/12/28 12:47",
+ "checked": "2026/12/28 12:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -73,27 +73,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1533847306410004540",
    "created": "2026-08-03T14:41:35.353000+00:00",
    "last_active": "2026-12-24",
-   "source": "forum"
-  },
-  {
-   "scenario": "刻限の魔導砲 case3",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-11-24",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "にゃぎさん",
-   "gm_active": false,
-   "url": "https://discord.com/channels/1001833522723561593/1564586112205197394",
-   "created": "2026-10-27T10:26:37.754000+00:00",
-   "last_active": "2026-11-28",
    "source": "forum"
   },
   {
@@ -941,6 +920,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-26",
+   "source": "forum"
+  },
+  {
+   "scenario": "刻限の魔導砲 case3",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-11-24",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "にゃぎさん",
+   "gm_active": false,
+   "url": "https://discord.com/channels/1001833522723561593/1564586112205197394",
+   "created": "2026-10-27T10:26:37.754000+00:00",
+   "last_active": "2026-11-28",
    "source": "forum"
   },
   {
