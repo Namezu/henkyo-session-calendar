@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/29 23:46",
- "checked": "2026/12/29 23:46",
+ "updated": "2026/12/30 00:02",
+ "checked": "2026/12/30 00:02",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -3503,7 +3503,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "水樹",
+   "gm": null,
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1559210538821615616",
    "created": "2026-10-12T14:26:01.186000+00:00",
@@ -5979,27 +5979,6 @@
    "source": "forum"
   },
   {
-   "scenario": "異史追憶:瓦礫の王",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-11",
-     "start": "21:00",
-     "end": null
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "むむこ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1533032211475861504",
-   "created": "2026-08-01T08:42:41.577000+00:00",
-   "last_active": "2026-08-12",
-   "source": "forum"
-  },
-  {
    "scenario": "人を集めてGMを回すキャンペーン",
    "reg": "ライバー＆ラビリンス",
    "reg_is_name": false,
@@ -6511,6 +6490,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "異史追憶:瓦礫の王",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-11",
+     "start": "21:00",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "むむこ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1533032211475861504",
+   "created": "2026-08-01T08:42:41.577000+00:00",
+   "last_active": "2026-08-12",
    "source": "forum"
   },
   {
