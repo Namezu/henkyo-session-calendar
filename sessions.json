@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/30 03:02",
- "checked": "2026/12/30 03:02",
+ "updated": "2026/12/30 03:47",
+ "checked": "2026/12/30 03:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -815,6 +815,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1585262479380848673",
    "created": "2026-12-23T11:47:07.837000+00:00",
    "last_active": "2026-12-28",
+   "source": "forum"
+  },
+  {
+   "scenario": "古を喰らうもの",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "シドラン",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1587541187525476383",
+   "created": "2026-12-29T18:41:54.195000+00:00",
+   "last_active": "2026-12-30",
    "source": "forum"
   },
   {
