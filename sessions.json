@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/31 01:02",
- "checked": "2026/12/31 01:02",
+ "updated": "2026/12/31 01:16",
+ "checked": "2026/12/31 01:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -104,7 +104,7 @@
    "open": true,
    "suriawase": true,
    "ongoing": false,
-   "gm": "水樹です",
+   "gm": "水樹",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1587159581552017528",
    "created": "2026-12-28T17:25:32.241000+00:00",
@@ -434,7 +434,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1389898698703507527",
    "created": "2025-07-02T09:21:12.840000+00:00",
-   "last_active": "2026-12-30",
+   "last_active": "2026-12-31",
    "source": "forum"
   },
   {
@@ -1524,7 +1524,7 @@
    "open": false,
    "suriawase": false,
    "ongoing": false,
-   "gm": "水樹です",
+   "gm": "水樹",
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1578741545673433178",
    "created": "2026-12-05T11:55:16.088000+00:00",
