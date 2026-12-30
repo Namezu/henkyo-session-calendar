@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/31 01:16",
- "checked": "2026/12/31 01:16",
+ "updated": "2026/12/31 02:47",
+ "checked": "2026/12/31 02:47",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -393,6 +393,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1584929397893242991",
    "created": "2026-12-22T13:43:35.022000+00:00",
    "last_active": "2026-12-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "尽きぬ欲望の黄金主義",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "start": "8:00",
+     "end": null
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "peridot",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1587889282712862861",
+   "created": "2026-12-30T17:45:06.555000+00:00",
+   "last_active": "2026-12-31",
    "source": "forum"
   },
   {
