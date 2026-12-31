@@ -1,6 +1,6 @@
 {
- "updated": "2027/01/01 00:03",
- "checked": "2027/01/01 00:03",
+ "updated": "2027/01/01 00:32",
+ "checked": "2027/01/01 00:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -308,27 +308,6 @@
    "url": "https://discord.com/channels/1001833522723561593/1586325416103256170",
    "created": "2026-12-26T10:10:51.700000+00:00",
    "last_active": "2026-12-27",
-   "source": "forum"
-  },
-  {
-   "scenario": "佯りの太陽におやすみ",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2027-01-01",
-     "start": "0:30",
-     "end": null
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "てん",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1588164901858312243",
-   "created": "2026-12-31T12:00:19.280000+00:00",
-   "last_active": "2026-12-31",
    "source": "forum"
   },
   {
@@ -815,6 +794,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-30",
+   "source": "forum"
+  },
+  {
+   "scenario": "佯りの太陽におやすみ",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2027-01-01",
+     "start": "0:30",
+     "end": null
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "てん",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1588164901858312243",
+   "created": "2026-12-31T12:00:19.280000+00:00",
+   "last_active": "2027-01-01",
    "source": "forum"
   },
   {
