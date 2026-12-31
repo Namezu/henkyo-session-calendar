@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/31 23:02",
- "checked": "2026/12/31 23:02",
+ "updated": "2027/01/01 00:03",
+ "checked": "2027/01/01 00:03",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -5874,27 +5874,6 @@
    "source": "forum"
   },
   {
-   "scenario": "依頼板の向こう側（初心者歓迎）",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-21",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1533848030585815080",
-   "created": "2026-08-03T14:44:28.010000+00:00",
-   "last_active": "2026-08-22",
-   "source": "forum"
-  },
-  {
    "scenario": "獰猛な植物園",
    "reg": "ミスリルクレスト",
    "reg_is_name": false,
@@ -5954,27 +5933,6 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1537780071564316682",
    "created": "2026-08-14T11:08:59.633000+00:00",
-   "last_active": "2026-08-16",
-   "source": "forum"
-  },
-  {
-   "scenario": "ランダムダンジョン･ダブルシャドウズ",
-   "reg": "ミスリルクレスト",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-08-15",
-     "start": "21:00",
-     "end": "24:00"
-    }
-   ],
-   "open": false,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "カテナドルグ",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1533848594153603072",
-   "created": "2026-08-03T14:46:42.375000+00:00",
    "last_active": "2026-08-16",
    "source": "forum"
   },
@@ -6511,6 +6469,48 @@
    "url": "https://discord.com/channels/1001833522723561593/1542489361747152956",
    "created": "2026-08-27T11:02:01.907000+00:00",
    "last_active": "2026-08-27",
+   "source": "forum"
+  },
+  {
+   "scenario": "依頼板の向こう側（初心者歓迎）",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-21",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1533848030585815080",
+   "created": "2026-08-03T14:44:28.010000+00:00",
+   "last_active": "2026-08-22",
+   "source": "forum"
+  },
+  {
+   "scenario": "ランダムダンジョン･ダブルシャドウズ",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-08-15",
+     "start": "21:00",
+     "end": "24:00"
+    }
+   ],
+   "open": false,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "カテナドルグ",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1533848594153603072",
+   "created": "2026-08-03T14:46:42.375000+00:00",
+   "last_active": "2026-08-16",
    "source": "forum"
   },
   {
