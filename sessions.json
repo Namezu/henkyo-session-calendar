@@ -1,6 +1,6 @@
 {
- "updated": "2026/12/31 21:02",
- "checked": "2026/12/31 21:02",
+ "updated": "2026/12/31 21:16",
+ "checked": "2026/12/31 21:16",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -740,27 +740,6 @@
    "source": "forum"
   },
   {
-   "scenario": "信仰の解放",
-   "reg": "ピースメイカー",
-   "reg_is_name": false,
-   "dates": [
-    {
-     "date": "2026-12-31",
-     "start": "14:00",
-     "end": "18:00"
-    }
-   ],
-   "open": true,
-   "suriawase": false,
-   "ongoing": false,
-   "gm": "dabdab",
-   "gm_active": true,
-   "url": "https://discord.com/channels/1001833522723561593/1584912737635668059",
-   "created": "2026-12-22T12:37:22.907000+00:00",
-   "last_active": "2026-12-31",
-   "source": "forum"
-  },
-  {
    "scenario": "外なるものの伝聞録 1頁目",
    "reg": "ピースメイカー",
    "reg_is_name": false,
@@ -836,6 +815,27 @@
    "url": "https://discord.com/channels/1001833522723561593/1570839564648579134",
    "created": "2026-11-13T16:35:37+00:00",
    "last_active": "2026-12-30",
+   "source": "forum"
+  },
+  {
+   "scenario": "信仰の解放",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [
+    {
+     "date": "2026-12-31",
+     "start": "14:00",
+     "end": "18:00"
+    }
+   ],
+   "open": true,
+   "suriawase": false,
+   "ongoing": false,
+   "gm": "dabdab",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1584912737635668059",
+   "created": "2026-12-22T12:37:22.907000+00:00",
+   "last_active": "2026-12-31",
    "source": "forum"
   },
   {
