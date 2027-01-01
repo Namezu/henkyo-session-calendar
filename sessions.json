@@ -1,6 +1,6 @@
 {
- "updated": "2027/01/01 22:02",
- "checked": "2027/01/01 22:02",
+ "updated": "2027/01/01 22:31",
+ "checked": "2027/01/01 22:31",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -6117,7 +6117,7 @@
    "gm_active": true,
    "url": "https://discord.com/channels/1001833522723561593/1580926655671701544",
    "created": "2026-12-11T12:38:06.909000+00:00",
-   "last_active": "2026-12-31",
+   "last_active": "2027-01-01",
    "source": "forum"
   },
   {
@@ -34830,7 +34830,7 @@
    "title": "調整【氷原開拓団】ゆきが、きれい。",
    "url": "https://discord.com/channels/1001833522723561593/1582766884011643051",
    "gm": "Mizshiro",
-   "open": true
+   "open": false
   }
  ]
 }
