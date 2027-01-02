@@ -1,6 +1,6 @@
 {
- "updated": "2027/01/03 03:32",
- "checked": "2027/01/03 03:32",
+ "updated": "2027/01/03 03:46",
+ "checked": "2027/01/03 03:46",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -588,6 +588,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1561334271342542948",
    "created": "2026-10-18T11:04:58.476000+00:00",
    "last_active": "2026-12-30",
+   "source": "forum"
+  },
+  {
+   "scenario": "幾千の刃、幾万の路、幾億のその果てに",
+   "reg": "ピースメイカー",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1588990739038085150",
+   "created": "2027-01-02T18:41:54.207000+00:00",
+   "last_active": "2027-01-03",
    "source": "forum"
   },
   {
