@@ -1,6 +1,6 @@
 {
- "updated": "2027/01/03 02:46",
- "checked": "2027/01/03 02:46",
+ "updated": "2027/01/03 03:32",
+ "checked": "2027/01/03 03:32",
  "guild": "辺境TRPG村",
  "sessions": [
   {
@@ -73,6 +73,21 @@
    "url": "https://discord.com/channels/1001833522723561593/1583522348986794095",
    "created": "2026-12-18T16:32:28.421000+00:00",
    "last_active": "2027-01-02",
+   "source": "forum"
+  },
+  {
+   "scenario": "黄金郷の残照",
+   "reg": "ミスリルクレスト",
+   "reg_is_name": false,
+   "dates": [],
+   "open": true,
+   "suriawase": true,
+   "ongoing": false,
+   "gm": "くらり",
+   "gm_active": true,
+   "url": "https://discord.com/channels/1001833522723561593/1588987373855711262",
+   "created": "2027-01-02T18:28:31.885000+00:00",
+   "last_active": "2027-01-03",
    "source": "forum"
   },
   {
